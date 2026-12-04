@@ -11,7 +11,6 @@
     
     <!-- Bezpieczeństwo i ochrona nagłówkowa na poziomie meta -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'self'; form-action 'none';">
-    <meta http-equiv="X-Frame-Options" content="DENY">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/">
@@ -811,7 +810,7 @@
                 <a href="https://orcid.org/0009-0003-7810-9073" target="_blank" rel="noopener noreferrer" class="header-badge-link" aria-label="ORCID Profile (opens in new tab)">
                     [ ORCID Profile ↗ ]
                 </a>
-                <button type="button" class="theme-toggle-btn js-theme-toggle" aria-label="Toggle Dark Mode" title="Switch Theme">
+                <button type="button" class="theme-toggle-btn js-theme-toggle" aria-label="Toggle Dark Mode" aria-pressed="false" title="Switch Theme">
                     [ SWITCH TO DARK ]
                 </button>
             </div>
@@ -956,15 +955,15 @@
                     <span class="venue">IFIP Summer School on Privacy and Data Management, KU Leuven Law Faculty, Belgium. [Double-Blind Peer-Reviewed]</span>
                 </li>
                 <li>
-                    <span class="status-badge status-upcoming">[ ACCEPTED, PRESENTATION: SEPT 2026 ]</span><br>
+                    <span class="status-badge status-completed">[ PRESENTED: SEPT 2026 ]</span><br>
                     <strong>Wilkołaski, W.</strong> (Presenting Author), Badźmirowska-Masłowska, K., "Quantum Cyberspace Bifurcation: A Comparative Analysis of Regulatory Approaches to Quantum Technologies."
                     <span class="venue">
-                        TPRC54: Research Conference on Communication, Information and Internet Policy, Washington, D.C., USA. [Double-Blind Peer-Reviewed Acceptance]<br>
+                        TPRC54: Research Conference on Communication, Information and Internet Policy, Washington, D.C., USA. [Double-Blind Peer-Reviewed]<br>
                         <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7475922" target="_blank" rel="noopener noreferrer" aria-label="Read abstract on SSRN (opens in new tab)">[ READ ABSTRACT ON SSRN (ID: 7475922) ↗ ]</a>
                     </span>
                 </li>
                 <li>
-                    <span class="status-badge status-upcoming">[ ACCEPTED: SEPT 2026 ]</span><br>
+                    <span class="status-badge status-completed">[ PRESENTED: SEPT 2026 ]</span><br>
                     Badźmirowska-Masłowska, K., & <strong>Wilkołaski, W.</strong>, "The UN Convention Against Cybercrime: Emerging Regulatory Dilemmas and Enforcement Bottlenecks."
                     <span class="venue">EUROCRIM 2026, European Society of Criminology [Double-Blind Peer-Reviewed Oral Presentation].</span>
                 </li>
@@ -1271,6 +1270,7 @@
             function updateThemeButton(isDark) {
                 if (themeToggleBtn) {
                     themeToggleBtn.textContent = isDark ? '[ SWITCH TO LIGHT ]' : '[ SWITCH TO DARK ]';
+                    themeToggleBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
                 }
             }
 
