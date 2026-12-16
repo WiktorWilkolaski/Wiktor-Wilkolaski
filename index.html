@@ -3,64 +3,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Wiktor Wilkołaski, a Deep Tech Law & Regulatory Engineering Researcher.">
+    <meta name="description" content="Academic portfolio of Wiktor Wilkołaski — Researcher in Comparative EU–US–PRC Technology Law, Post-Quantum Cryptographic Governance, and Distributed AI.">
     <meta name="author" content="Wiktor Wilkołaski">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
-    
-    <!-- Bezpieczeństwo i ochrona nagłówkowa na poziomie meta -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'self'; form-action 'none';">
 
-    <!-- Canonical URL -->
+    <!-- Meta-level Content Security Policy (tightened for self-hosted assets; note: frame-ancestors requires HTTP headers via Cloudflare Pages / reverse proxy) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'none';">
+
+    <!-- Canonical & Verified Identity Links -->
     <link rel="canonical" href="https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/">
+    <link rel="me" href="https://orcid.org/0009-0003-7810-9073">
+    <link rel="me" href="https://www.linkedin.com/in/wiktor-wilko%C5%82aski-183476325">
 
     <!-- Open Graph Metadata -->
-    <meta property="og:title" content="Wiktor Wilkołaski | Tech Law & Cybersecurity Researcher">
-    <meta property="og:description" content="Portfolio of Wiktor Wilkołaski, a Deep Tech Law & Regulatory Engineering Researcher.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/"> 
-    <meta property="og:image" content="https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/wiktor-wilkolaski-portrait-2026.jpg"> 
+    <meta property="og:title" content="Wiktor Wilkołaski | Comparative Technology Law &amp; Cryptographic Governance">
+    <meta property="og:description" content="Academic portfolio of Wiktor Wilkołaski — Comparative EU–US–PRC Technology Law, Post-Quantum Cryptographic Governance, and Distributed AI.">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/">
+    <meta property="og:image" content="https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/wiktor-wilkolaski-portrait-2026.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
     <!-- Twitter Card Metadata -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Wiktor Wilkołaski | Tech Law & Cybersecurity Researcher">
-    <meta name="twitter:description" content="Portfolio of Wiktor Wilkołaski, a Deep Tech Law & Regulatory Engineering Researcher.">
+    <meta name="twitter:title" content="Wiktor Wilkołaski | Comparative Technology Law &amp; Cryptographic Governance">
+    <meta name="twitter:description" content="Comparative EU–US–PRC Technology Law, Post-Quantum Cryptographic Governance, and Distributed AI.">
     <meta name="twitter:image" content="https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/wiktor-wilkolaski-portrait-2026.jpg">
 
-    <title>Wiktor Wilkołaski | Tech Law & Cybersecurity Researcher</title>
-    
-    <!-- Wektorowy Favicon Terminalowy -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23121212'/><text x='5' y='22' font-family='monospace' font-size='18' font-weight='bold' fill='%234ade80'>&gt;_</text></svg>">
+    <title>Wiktor Wilkołaski | Comparative Technology Law &amp; Cryptographic Governance</title>
 
-    <!-- Dane strukturalne Schema.org / JSON-LD -->
+    <!-- Monogram SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23121212'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-size='13' font-weight='bold' fill='%234ade80'>WW</text></svg>">
+
+    <!-- Schema.org v30.1 Unified @graph Entity Markup (ProfilePage + Person + ScholarlyArticle) -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Wiktor Wilkołaski",
-        "url": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/",
-        "jobTitle": "Researcher in Technology Law, Information Security Governance & Applied Cryptographic Policy",
-        "sameAs": [
-            "https://orcid.org/0009-0003-7810-9073",
-            "https://www.linkedin.com/in/wiktor-wilko%C5%82aski-183476325"
-        ],
-        "affiliation": [
+        "@graph": [
             {
-                "@type": "Organization",
-                "name": "War Studies University"
+                "@type": "ProfilePage",
+                "@id": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/#webpage",
+                "url": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/",
+                "name": "Wiktor Wilkołaski — Academic Portfolio",
+                "mainEntity": {
+                    "@id": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/#person"
+                },
+                "dateModified": "2026-12-16"
             },
             {
-                "@type": "Organization",
-                "name": "SAVE THE CLICK Foundation"
+                "@type": "Person",
+                "@id": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/#person",
+                "name": "Wiktor Wilkołaski",
+                "alternateName": "Wiktor Wilkolaski",
+                "url": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/",
+                "image": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/wiktor-wilkolaski-portrait-2026.jpg",
+                "jobTitle": "Researcher in Comparative Technology Law, Information Security Governance & Applied Cryptographic Policy",
+                "knowsAbout": [
+                    "Comparative Technology Law",
+                    "EU Digital Sovereignty",
+                    "PRC Cybersecurity and Data Law",
+                    "Post-Quantum Cryptography Governance",
+                    "Harvest-Now Decrypt-Later Surveillance",
+                    "Distributed Machine Learning and AI Liability",
+                    "NIS2 Directive"
+                ],
+                "knowsLanguage": ["pl", "en", "fr", "de"],
+                "award": [
+                    "Minister of National Defence Scholarship (2025/2026)",
+                    "Tadeusz Kutrzeba Commemorative Medal (2026)"
+                ],
+                "alumniOf": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "War Studies University",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Warsaw",
+                        "addressCountry": "PL"
+                    }
+                },
+                "affiliation": [
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "War Studies University"
+                    },
+                    {
+                        "@type": "Organization",
+                        "name": "SAVE THE CLICK Foundation"
+                    }
+                ],
+                "sameAs": [
+                    "https://orcid.org/0009-0003-7810-9073",
+                    "https://www.linkedin.com/in/wiktor-wilko%C5%82aski-183476325"
+                ]
+            },
+            {
+                "@type": "ScholarlyArticle",
+                "@id": "https://link.springer.com/chapter/10.1007/978-981-95-4677-0_19",
+                "headline": "Quantum Cybercrime: Challenges in the Age of Advancing Quantum Computing Across the European Union, United States of America, and People's Republic of China",
+                "author": [
+                    { "@id": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/#person" },
+                    { "@type": "Person", "name": "Katarzyna Badźmirowska-Masłowska" }
+                ],
+                "datePublished": "2025",
+                "isPartOf": {
+                    "@type": "Book",
+                    "name": "Science of Cyber Security (SciSec 2025), Lecture Notes in Computer Science, Vol. 16211"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Springer Nature"
+                },
+                "identifier": "https://doi.org/10.1007/978-981-95-4677-0_19",
+                "url": "https://link.springer.com/chapter/10.1007/978-981-95-4677-0_19"
+            },
+            {
+                "@type": "ScholarlyArticle",
+                "@id": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7475922",
+                "headline": "Regulatory Divergence in Quantum Cyberspace: A Comparative Analysis of Regulatory Approaches to Quantum Technologies",
+                "author": [
+                    { "@id": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/#person" },
+                    { "@type": "Person", "name": "Katarzyna Badźmirowska-Masłowska" }
+                ],
+                "datePublished": "2026",
+                "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7475922"
+            },
+            {
+                "@type": "ScholarlyArticle",
+                "@id": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6875399",
+                "headline": "The 'Quantum Paradox' and 'Liability Based on Deterministic Risk': Examining Data Breach Liability, Duty of Care, and Retroactivity in the European Union, United States of America, and People's Republic of China",
+                "author": { "@id": "https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/#person" },
+                "datePublished": "2026",
+                "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6875399"
             }
         ]
     }
     </script>
 
-    <!-- Synchroniczny Skrypt Anty-FOUC -->
+    <!-- Synchronous Anti-FOUC Theme Loader -->
     <script>
         (function() {
             try {
@@ -76,18 +157,17 @@
     <style>
         :root {
             --bg: #ffffff;
-            --surface-bg: #f9f9f9;
+            --surface-bg: #f8f9f8;
             --overlay-bg: rgba(255, 255, 255, 0.92);
             --text-primary: #151515;
-            --text-muted: #464646; /* Skalibrowany pod WCAG 2.2 AA (6.01:1 na #f9f9f9) */
+            --text-muted: #464646; /* WCAG 2.2 AA/AAA contrast on #f8f9f8 */
             --border-color: #cccccc;
             --border-subtle: #e5e5e5;
-            --accent-green: #086338; 
-            --accent-red: #a10000;
-            --accent-amber: #944a00;
+            --accent-green: #086338;
+            --accent-amber: #8a4600;
             --focus-ring: #086338;
             --focus-offset-color: #ffffff;
-            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
             --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, "Liberation Mono", monospace;
         }
 
@@ -99,29 +179,29 @@
             --text-muted: #a3a3a3;
             --border-color: #383838;
             --border-subtle: #262626;
-            --accent-green: #4ade80; 
+            --accent-green: #4ade80;
             --accent-amber: #fbbf24;
             --focus-ring: #4ade80;
             --focus-offset-color: #121212;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        
-        html { 
-            scroll-behavior: smooth; 
-            scroll-padding-top: 30px; 
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 30px;
         }
 
         body {
             background-color: var(--bg);
             color: var(--text-primary);
             font-family: var(--font-sans);
-            font-size: 15px;
-            line-height: 1.65;
+            font-size: 16px; /* W3C / Apple / Material readable body baseline */
+            line-height: 1.68; /* Exceeds WCAG 2.2 SC 1.4.12 >= 1.5x */
             max-width: 960px;
             margin: 0 auto;
-            padding: 0 20px 60px 20px; 
-            transition: background-color 0.25s ease, color 0.25s ease; 
+            padding: 0 22px 64px 22px;
+            transition: background-color 0.25s ease, color 0.25s ease;
         }
 
         .sr-only {
@@ -136,7 +216,7 @@
             border: 0;
         }
 
-        /* Skip link dla ułatwionej nawigacji klawiaturą (WCAG 2.4.1) */
+        /* WCAG 2.4.1 Skip Navigation */
         .skip-link:focus {
             position: fixed;
             top: 15px;
@@ -157,112 +237,113 @@
             outline-offset: 2px;
         }
 
-        main:focus {
-            outline: none;
-        }
+        main:focus { outline: none; }
 
-        p, .content-list li { 
-            text-align: left; 
+        /* WCAG 2.2 SC 1.4.8 Optimal Reading Measure (65-72ch) */
+        p, .content-list li {
+            text-align: left;
             text-wrap: pretty;
-            margin-bottom: 20px; 
+            margin-bottom: 18px;
+            max-width: 72ch;
         }
 
-        a { 
-            color: var(--text-primary); 
-            text-decoration: none; 
-            border-bottom: 1px solid var(--text-primary); 
-            transition: background-color 0.15s ease, color 0.15s ease; 
+        a {
+            color: var(--text-primary);
+            text-decoration: none;
+            border-bottom: 1px solid var(--text-primary);
+            transition: background-color 0.15s ease, color 0.15s ease;
         }
-        a:hover { 
-            color: var(--bg); 
-            background-color: var(--text-primary); 
+        a:hover {
+            color: var(--bg);
+            background-color: var(--text-primary);
         }
 
-        a:focus-visible, 
-        button:focus-visible, 
+        a:focus-visible,
+        button:focus-visible,
         summary:focus-visible {
             outline: 2px solid var(--focus-ring);
             outline-offset: 3px;
             box-shadow: 0 0 0 3px var(--focus-offset-color);
         }
 
-        h1 { 
-            font-family: var(--font-mono); 
-            font-size: 2em; 
-            font-weight: 600; 
-            letter-spacing: -0.5px; 
-            margin-bottom: 5px; 
-            text-transform: uppercase; 
-        }
-        
-        .blinking-cursor {
-            font-weight: 400;
-            color: var(--accent-green);
-            animation: blink 1s step-end 4 forwards; /* WCAG 2.2.2: Wygaszenie ciągłego migania */
-        }
-        @keyframes blink { 50% { opacity: 0; } }
-
-        h2 { 
-            font-family: var(--font-mono); 
-            font-size: 1.1em; 
-            text-transform: uppercase; 
-            letter-spacing: 1px; 
-            margin-top: 55px; 
-            margin-bottom: 22px; 
-            border-bottom: 1px solid var(--text-primary); 
-            padding-bottom: 8px; 
-        }
-        
-        .meta-mono { font-family: var(--font-mono); font-size: 0.85em; color: var(--text-muted); }
-        .accent-mono { font-family: var(--font-mono); font-size: 0.85em; color: var(--text-primary); font-weight: bold; }
-        
-        .motto-text {
+        h1 {
             font-family: var(--font-mono);
-            font-size: 0.95em;
-            font-weight: 700;
-            letter-spacing: 1.5px;
-            color: var(--accent-green);
-            margin-top: 10px;
+            font-size: 1.95em;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
             text-transform: uppercase;
+        }
+
+        h2 {
+            font-family: var(--font-mono);
+            font-size: 1.05em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 52px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--text-primary);
+            padding-bottom: 8px;
+        }
+
+        h3.sub-heading {
+            font-family: var(--font-mono);
+            font-size: 0.84em;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--accent-green);
+            margin-top: 26px;
+            margin-bottom: 14px;
+        }
+
+        .meta-mono { font-family: var(--font-mono); font-size: 0.82em; color: var(--text-muted); }
+
+        .discipline-tagline {
+            font-family: var(--font-mono);
+            font-size: 0.82em;
+            font-weight: 600;
+            letter-spacing: 0.35px;
+            color: var(--accent-green);
+            margin-top: 8px;
         }
 
         .status-badge {
             font-family: var(--font-mono);
-            font-size: 0.75em;
+            font-size: 0.72em;
             font-weight: bold;
             display: inline-block;
-            margin-bottom: 6px;
-            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+            letter-spacing: 0.4px;
         }
-        .status-completed { color: var(--accent-green); }
-        .status-upcoming { color: var(--accent-amber); }
-        .status-artifact { color: var(--text-muted); }
+        .status-published { color: var(--accent-green); }
+        .status-forthcoming { color: var(--accent-amber); }
+        .status-working { color: var(--text-muted); }
 
         .header-container {
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            margin-bottom: 40px;
-            padding-top: 40px;
-            padding-bottom: 20px;
+            gap: 24px;
+            margin-bottom: 36px;
+            padding-top: 38px;
+            padding-bottom: 22px;
             border-bottom: 2px solid var(--text-primary);
-            position: relative;
             background-color: var(--bg);
             transition: background-color 0.25s ease;
         }
 
         .header-badges {
-            margin-top: 15px;
+            margin-top: 16px;
             display: flex;
-            gap: 10px;
-            flex-wrap: wrap; 
+            gap: 9px;
+            flex-wrap: wrap;
         }
 
         .header-badge-link, .theme-toggle-btn {
             font-family: var(--font-mono);
-            font-size: 0.8em;
+            font-size: 0.76em;
             border: 1px solid var(--border-color);
-            padding: 8px 14px;
+            padding: 8px 13px;
             min-height: 44px;
             display: inline-flex;
             align-items: center;
@@ -281,7 +362,6 @@
             border-color: var(--text-primary);
         }
 
-        /* Dominacja Primary CTA dla Academic CV w nagłówku */
         .header-badge-link.badge-highlight {
             border: 1px solid var(--text-primary);
             font-weight: bold;
@@ -294,21 +374,20 @@
             color: var(--text-primary);
         }
 
-        .theme-toggle-btn {
-            border-style: dashed;
-        }
+        .theme-toggle-btn { border-style: dashed; }
 
-        .nav-links { 
-            font-family: var(--font-mono); 
-            font-size: 0.85em; 
+        .nav-links {
+            font-family: var(--font-mono);
+            font-size: 0.82em;
             display: flex;
             flex-wrap: wrap;
-            gap: 6px;
+            gap: 4px;
+            flex-shrink: 0;
         }
 
-        .nav-links a { 
-            border-bottom: 1px solid transparent; 
-            padding: 8px 12px;
+        .nav-links a {
+            border-bottom: 1px solid transparent;
+            padding: 8px 10px;
             min-height: 44px;
             display: inline-flex;
             align-items: center;
@@ -316,64 +395,239 @@
             transition: background-color 0.15s ease, border-color 0.15s ease;
         }
 
-        .nav-links a:hover, .nav-links a:focus-visible { 
-            background-color: var(--surface-bg); 
-            color: var(--text-primary); 
-            border-bottom-color: var(--text-primary); 
-            text-decoration: none; 
+        .nav-links a:hover, .nav-links a:focus-visible {
+            background-color: var(--surface-bg);
+            color: var(--text-primary);
+            border-bottom-color: var(--text-primary);
+            text-decoration: none;
         }
 
         .intro-grid {
             display: grid;
             grid-template-columns: 1fr 190px;
-            gap: 40px;
+            gap: 38px;
             align-items: start;
         }
-        
-        .notice-block { 
-            border-left: 3px solid var(--text-primary); 
-            padding: 16px 20px; 
-            margin: 28px 0; 
-            font-size: 0.95em; 
-            background: var(--surface-bg); 
+
+        /* 10-Second Scannable Executive Credentials Strip (Nielsen Norman Group) */
+        .highlights-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin: 26px 0 8px 0;
         }
 
-        .origin-label { margin-right: 8px; }
-        .notice-label { display: block; margin-bottom: 5px; }
+        .highlight-card {
+            background: var(--surface-bg);
+            border: 1px solid var(--border-subtle);
+            border-top: 2px solid var(--accent-green);
+            padding: 12px 14px;
+        }
+
+        .highlight-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.7em;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--accent-green);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .highlight-value {
+            font-size: 0.86em;
+            line-height: 1.45;
+            color: var(--text-primary);
+        }
+
+        .notice-block {
+            border-left: 3px solid var(--accent-green);
+            padding: 15px 20px;
+            margin: 22px 0;
+            font-size: 0.92em;
+            background: var(--surface-bg);
+            max-width: 72ch;
+        }
+
+        .notice-label {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--accent-green);
+            font-weight: 600;
+        }
+
+        /* Bilingual Chinese Micro-Profile Disclosure (WHU / Greater China Supervisors) */
+        .zh-profile-details {
+            margin: 18px 0 6px 0;
+            max-width: 72ch;
+            border: 1px solid var(--border-subtle);
+            background: var(--surface-bg);
+            padding: 10px 16px;
+        }
+
+        .zh-profile-details summary {
+            font-family: var(--font-mono);
+            font-size: 0.8em;
+            font-weight: 700;
+            color: var(--accent-green);
+            cursor: pointer;
+            list-style-position: outside;
+            padding: 4px 0;
+        }
+
+        .zh-profile-details summary:hover { color: var(--text-primary); }
+
+        .zh-profile-body {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid var(--border-subtle);
+            font-size: 0.92em;
+            line-height: 1.78;
+            color: var(--text-primary);
+        }
+
+        /* Publication Category Filter Controls */
+        .pub-filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 18px 0 22px 0;
+        }
+
+        .pub-filter-btn {
+            font-family: var(--font-mono);
+            font-size: 0.76em;
+            font-weight: 600;
+            padding: 7px 14px;
+            min-height: 40px;
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            cursor: pointer;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .pub-filter-btn:hover,
+        .pub-filter-btn[aria-pressed="true"] {
+            background: var(--text-primary);
+            color: var(--bg);
+            border-color: var(--text-primary);
+        }
+
+        .pub-group[hidden] { display: none; }
+
+        /* Inline Scholarly Action Row (Abstract & One-Click BibTeX) */
+        .paper-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .paper-action-link,
+        .bibtex-copy-btn {
+            font-family: var(--font-mono);
+            font-size: 0.76em;
+            font-weight: 600;
+            padding: 4px 10px;
+            min-height: 32px;
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid var(--border-color);
+            background: var(--surface-bg);
+            color: var(--text-primary);
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .paper-action-link:hover,
+        .bibtex-copy-btn:hover {
+            background: var(--text-primary);
+            color: var(--bg);
+            border-color: var(--text-primary);
+        }
+
+        .bibtex-feedback {
+            font-family: var(--font-mono);
+            font-size: 0.74em;
+            color: var(--accent-green);
+        }
+
+        .paper-details {
+            margin-top: 8px;
+        }
+
+        .paper-details summary {
+            font-family: var(--font-mono);
+            font-size: 0.76em;
+            font-weight: 600;
+            color: var(--accent-green);
+            cursor: pointer;
+            display: inline-block;
+            padding: 3px 0;
+        }
+
+        .paper-details summary:hover { color: var(--text-primary); }
+
+        .paper-details-box {
+            margin-top: 8px;
+            padding: 12px 14px;
+            background: var(--surface-bg);
+            border-left: 2px solid var(--accent-green);
+            font-size: 0.88em;
+            color: var(--text-muted);
+        }
+
+        .bibtex-pre {
+            font-family: var(--font-mono);
+            font-size: 0.78em;
+            line-height: 1.5;
+            overflow-x: auto; /* WCAG 2.2 SC 1.4.10 Reflow containment */
+            white-space: pre;
+            color: var(--text-primary);
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid var(--border-subtle);
+        }
 
         .download-buttons-container {
-            margin-top: 35px; 
-            margin-bottom: 50px; 
-            display: flex; 
-            flex-wrap: wrap; 
+            margin-top: 32px;
+            margin-bottom: 44px;
+            display: flex;
+            flex-wrap: wrap;
             gap: 16px;
         }
 
         .download-btn {
-            margin: 0; 
-            display: inline-flex; 
-            align-items: center; 
-            min-height: 44px; 
-            padding: 12px 20px; 
-            font-weight: bold; 
-            text-decoration: none; 
-            border-left: 3px solid var(--text-primary); 
-            background: var(--surface-bg); 
-            color: var(--text-primary); 
-            transition: background-color 0.15s ease, color 0.15s ease;
+            margin: 0;
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 12px 20px;
+            font-family: var(--font-mono);
+            font-size: 0.82em;
+            font-weight: bold;
+            text-decoration: none;
+            border: 1px solid var(--border-color);
+            border-left: 3px solid var(--text-primary);
+            background: var(--surface-bg);
+            color: var(--text-primary);
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
         }
         .download-btn:hover {
             background-color: var(--text-primary);
             color: var(--bg);
+            border-color: var(--text-primary);
         }
-        .download-btn.download-btn-accent { 
-            border-left-color: var(--accent-green); 
-        }
+        .download-btn.download-btn-accent { border-left-color: var(--accent-green); }
 
         .cta-container {
             margin-top: 50px;
-            padding: 35px 25px;
-            border: 2px solid var(--text-primary);
+            padding: 34px 26px;
+            border: 1.5px solid var(--text-primary);
             background-color: var(--surface-bg);
             text-align: center;
         }
@@ -386,17 +640,23 @@
             text-align: center;
         }
 
+        .cta-container p {
+            text-align: center;
+            max-width: 64ch;
+            margin: 0 auto 18px auto;
+        }
+
         .contact-actions-wrapper {
-            margin-top: 25px;
+            margin-top: 22px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 15px;
+            gap: 14px;
         }
 
         .contact-buttons-row {
             display: flex;
-            gap: 15px;
+            gap: 14px;
             flex-wrap: wrap;
             justify-content: center;
         }
@@ -405,14 +665,14 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            min-height: 48px;
-            padding: 12px 26px;
+            min-height: 46px;
+            padding: 11px 24px;
             background-color: var(--text-primary);
             color: var(--bg);
             font-family: var(--font-mono);
             font-weight: bold;
-            font-size: 0.9em;
-            letter-spacing: 0.5px;
+            font-size: 0.82em;
+            letter-spacing: 0.4px;
             border: 1px solid var(--text-primary);
             transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
             cursor: pointer;
@@ -428,7 +688,7 @@
 
         .contact-feedback {
             font-family: var(--font-mono);
-            font-size: 0.85em;
+            font-size: 0.82em;
             min-height: 22px;
             color: var(--accent-green);
         }
@@ -444,7 +704,7 @@
             min-width: 44px;
             padding: 8px 14px;
             font-family: var(--font-mono);
-            font-size: 0.85em;
+            font-size: 0.82em;
             font-weight: bold;
             cursor: pointer;
             opacity: 0;
@@ -453,48 +713,48 @@
             transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.15s ease, color 0.15s ease;
             z-index: 99;
         }
-        
+
         .back-to-top-btn.visible {
             opacity: 1;
             transform: translateY(0);
             pointer-events: auto;
         }
-        
+
         .back-to-top-btn:hover {
             background-color: var(--bg);
             color: var(--text-primary);
         }
 
-        .content-list { 
-            padding-left: 0; 
-            list-style: none; 
-            margin-bottom: 30px; 
-        }
-        
-        .content-list li { 
-            margin-bottom: 24px; 
-            padding-left: 24px; 
-            position: relative; 
+        .content-list {
+            padding-left: 0;
+            list-style: none;
+            margin-bottom: 24px;
         }
 
-        .content-list li::before { 
-            content: "■"; 
-            position: absolute; 
-            left: 0; 
-            top: 2px; 
-            font-size: 0.6em; 
-            color: var(--text-primary); 
+        .content-list li {
+            margin-bottom: 22px;
+            padding-left: 22px;
+            position: relative;
         }
-        
-        .venue { 
-            font-family: var(--font-mono); 
-            font-size: 0.82em; 
-            color: var(--text-muted); 
-            display: block; 
-            margin-top: 8px; 
-            padding-left: 12px; 
-            border-left: 1px solid var(--border-color); 
-            line-height: 1.6; 
+
+        .content-list li::before {
+            content: "■";
+            position: absolute;
+            left: 0;
+            top: 3px;
+            font-size: 0.54em;
+            color: var(--accent-green);
+        }
+
+        .venue {
+            font-family: var(--font-mono);
+            font-size: 0.8em;
+            color: var(--text-muted);
+            display: block;
+            margin-top: 7px;
+            padding-left: 12px;
+            border-left: 1.5px solid var(--border-color);
+            line-height: 1.62;
         }
 
         .img-btn-wrapper {
@@ -514,115 +774,116 @@
             object-position: center 18%;
             border: 1px solid var(--text-primary);
             display: block;
-            transition: transform 0.25s ease, box-shadow 0.25s ease; 
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
-        .img-btn-wrapper:hover .profile-img, .img-btn-wrapper:focus-visible .profile-img { 
-            transform: translateY(-2px); 
-            box-shadow: 4px 4px 0px rgba(0,0,0,0.12); 
+        .img-btn-wrapper:hover .profile-img,
+        .img-btn-wrapper:focus-visible .profile-img {
+            transform: translateY(-2px);
+            box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.12);
         }
-        
-        .profile-wrapper { 
-            text-align: right; 
-        }
+
+        .profile-wrapper { text-align: right; }
         .profile-wrapper .img-btn-wrapper {
             display: inline-block;
             width: auto;
         }
 
-        .fieldwork-grid {
+        .gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
             gap: 22px;
-            margin-top: 25px;
+            margin-top: 22px;
         }
 
-        .fieldwork-desc { margin-bottom: 20px; }
-        
-        figure { 
-            background: var(--bg); 
-            border: 1px solid var(--border-color); 
-            padding: 8px; 
-            transition: border-color 0.2s ease, box-shadow 0.2s ease; 
-            overflow: hidden; 
+        .gallery-desc { margin-bottom: 18px; max-width: 100%; }
+
+        figure {
+            background: var(--bg);
+            border: 1px solid var(--border-color);
+            padding: 8px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            overflow: hidden;
         }
 
-        figure:hover, figure:focus-within { 
-            border-color: var(--text-primary); 
-            box-shadow: 4px 4px 0px rgba(0,0,0,0.06); 
+        figure:hover, figure:focus-within {
+            border-color: var(--text-primary);
+            box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.06);
         }
-        
-        /* Proporcje 3:2 skorelowane z width/height w HTML - eliminacja CLS */
-        .fieldwork-img { 
-            width: 100%; 
-            height: auto; 
-            aspect-ratio: 3 / 2; 
-            object-fit: cover; 
-            display: block; 
-            transition: transform 0.3s ease; 
+
+        /* 3:2 aspect ratio matched to HTML width/height to prevent CLS */
+        .gallery-img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 3 / 2;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
         }
-        
-        .img-btn-wrapper:hover .fieldwork-img, 
-        .img-btn-wrapper:focus-visible .fieldwork-img { 
-            transform: scale(1.02); 
+
+        .img-btn-wrapper:hover .gallery-img,
+        .img-btn-wrapper:focus-visible .gallery-img {
+            transform: scale(1.02);
         }
-        
-        figcaption { 
-            font-family: var(--font-sans); 
-            font-size: 0.85em; 
-            color: var(--text-primary); 
-            padding-top: 12px; 
-            line-height: 1.5; 
+
+        figcaption {
+            font-family: var(--font-sans);
+            font-size: 0.84em;
+            color: var(--text-primary);
+            padding-top: 12px;
+            line-height: 1.5;
         }
-        
-        .log-header {
+
+        .entry-header {
             font-family: var(--font-mono);
             display: flex;
             justify-content: space-between;
+            align-items: baseline;
+            gap: 8px;
             border-bottom: 1px solid var(--border-subtle);
             padding-bottom: 6px;
             margin-bottom: 8px;
-        }
-
-        .log-details {
-            margin-top: 14px;
             font-size: 0.9em;
         }
 
-        .log-details summary {
+        .note-details {
+            margin-top: 12px;
+            font-size: 0.92em;
+        }
+
+        .note-details summary {
             font-family: var(--font-mono);
+            font-size: 0.85em;
             font-weight: bold;
             color: var(--accent-green);
             cursor: pointer;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             padding: 4px 0;
             display: inline-block;
         }
 
-        .log-details summary:hover { color: var(--text-primary); }
+        .note-details summary:hover { color: var(--text-primary); }
 
-        .log-details-content {
+        .note-details-content {
             border-left: 2px solid var(--border-color);
-            padding-left: 15px;
-            margin-top: 10px;
+            padding-left: 14px;
+            margin-top: 8px;
             color: var(--text-muted);
         }
 
-        .log-details-content p { margin-bottom: 12px; text-align: left; }
-        .log-details-content ul { margin-bottom: 12px; padding-left: 20px; list-style-type: disc; }
-        .log-details-content li { margin-bottom: 8px; text-align: left; }
+        .note-details-content p { margin-bottom: 10px; text-align: left; }
 
         .collapse-btn {
             background: transparent;
             border: 1px solid var(--border-color);
             color: var(--text-primary);
             font-family: var(--font-mono);
-            font-size: 0.8em;
+            font-size: 0.76em;
             font-weight: bold;
             padding: 8px 14px;
             cursor: pointer;
-            margin-top: 10px;
-            min-height: 44px; /* Pełne 44px dotykowe zgodnie z WCAG */
+            margin-top: 6px;
+            min-height: 44px;
             transition: all 0.15s ease;
             display: inline-flex;
             align-items: center;
@@ -634,9 +895,11 @@
             color: var(--bg);
             border-color: var(--text-primary);
         }
-        
-        details[open] .log-details-content {
-            animation: fadeInDetails 0.3s ease-out forwards;
+
+        details[open] .note-details-content,
+        details[open] .paper-details-box,
+        details[open] .zh-profile-body {
+            animation: fadeInDetails 0.25s ease-out forwards;
         }
         @keyframes fadeInDetails {
             from { opacity: 0; transform: translateY(-4px); }
@@ -675,35 +938,35 @@
             from { opacity: 0; }
             to { opacity: 1; }
         }
-        
-        .lightbox-img { 
-            max-width: 90vw; 
-            max-height: 82vh; 
-            border: 1px solid var(--text-primary); 
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15); 
-            display: block; 
+
+        .lightbox-img {
+            max-width: 90vw;
+            max-height: 82vh;
+            border: 1px solid var(--text-primary);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            display: block;
         }
-        
-        .lightbox-caption-container { 
-            margin-top: 16px; 
-            max-width: 90vw; 
-            font-family: var(--font-mono); 
-            font-size: 0.85em; 
-            text-align: center; 
-            color: var(--text-primary); 
+
+        .lightbox-caption-container {
+            margin-top: 16px;
+            max-width: 90vw;
+            font-family: var(--font-mono);
+            font-size: 0.84em;
+            text-align: center;
+            color: var(--text-primary);
         }
-        
+
         .lightbox-close {
-            position: fixed; 
-            top: 20px; 
-            right: 25px; 
-            font-family: var(--font-mono); 
-            font-size: 1.8rem; 
-            color: var(--text-primary); 
-            cursor: pointer; 
-            z-index: 1001; 
-            background: var(--surface-bg); 
-            border: 1px solid var(--border-color); 
+            position: fixed;
+            top: 20px;
+            right: 25px;
+            font-family: var(--font-mono);
+            font-size: 1.8rem;
+            color: var(--text-primary);
+            cursor: pointer;
+            z-index: 1001;
+            background: var(--surface-bg);
+            border: 1px solid var(--border-color);
             width: 44px;
             height: 44px;
             display: flex;
@@ -713,41 +976,49 @@
             transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
         }
 
-        .lightbox-close:hover, .lightbox-close:focus-visible { 
-            transform: scale(1.05); 
-            background-color: var(--text-primary); 
-            color: var(--bg); 
+        .lightbox-close:hover, .lightbox-close:focus-visible {
+            transform: scale(1.05);
+            background-color: var(--text-primary);
+            color: var(--bg);
         }
 
-        footer { 
-            margin-top: 40px; 
-            padding-top: 25px; 
-            border-top: 1px solid var(--border-color); 
-            font-family: var(--font-mono); 
-            font-size: 0.8em; 
-            color: var(--text-muted); 
-            line-height: 1.8; 
+        footer {
+            margin-top: 42px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-color);
+            font-family: var(--font-mono);
+            font-size: 0.78em;
+            color: var(--text-muted);
+            line-height: 1.8;
         }
-        .footer-layout { 
-            display: flex; 
-            justify-content: space-between; 
-            flex-wrap: wrap; 
-            gap: 20px; 
+        .footer-layout {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
         }
         .footer-meta { text-align: right; }
-        .footer-copyright { margin-top: 25px; }
+        .footer-copyright { margin-top: 20px; max-width: 100%; }
+
+        @media (max-width: 820px) {
+            .highlights-strip { grid-template-columns: repeat(2, 1fr); }
+        }
 
         @media (max-width: 768px) {
-            body { padding: 0 16px 30px 16px; }
-            .header-container { flex-direction: column; gap: 15px; margin-bottom: 30px; padding-top: 25px; }
-            .intro-grid { grid-template-columns: 1fr; gap: 25px; }
+            body { padding: 0 16px 32px 16px; }
+            .header-container { flex-direction: column; gap: 16px; margin-bottom: 28px; padding-top: 24px; }
+            .intro-grid { grid-template-columns: 1fr; gap: 24px; }
             .profile-wrapper { text-align: left; }
             .profile-img { width: 160px; height: 200px; }
-            .log-header { flex-direction: column; gap: 4px; }
-            .footer-meta { text-align: left; } 
+            .entry-header { flex-direction: column; gap: 3px; }
+            .footer-meta { text-align: left; }
             .back-to-top-btn { bottom: 16px; right: 16px; }
             .contact-buttons-row { flex-direction: column; width: 100%; }
             .cta-btn { width: 100%; }
+        }
+
+        @media (max-width: 480px) {
+            .highlights-strip { grid-template-columns: 1fr; }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -760,421 +1031,527 @@
         }
 
         @media print {
-            body { 
-                background: #ffffff !important; 
-                color: #000000 !important; 
-                font-size: 11pt; 
-                padding: 0; 
-                max-width: 100%; 
+            body {
+                background: #ffffff !important;
+                color: #000000 !important;
+                font-size: 11pt;
+                padding: 0;
+                max-width: 100%;
             }
-            .header-badges, .theme-toggle-btn, .back-to-top-btn, 
-            .lightbox-dialog, .collapse-btn, .contact-actions-wrapper, .skip-link { 
-                display: none !important; 
+            .header-badges, .theme-toggle-btn, .back-to-top-btn, .pub-filter-bar,
+            .lightbox-dialog, .collapse-btn, .contact-actions-wrapper, .skip-link,
+            .bibtex-copy-btn {
+                display: none !important;
             }
             a { border-bottom: none !important; color: #000000 !important; }
-            a[href^="http"]:after { 
-                content: " [" attr(href) "]"; 
-                font-size: 0.8em; 
-                color: #444444; 
+            a[href^="http"]:after {
+                content: " [" attr(href) "]";
+                font-size: 0.8em;
+                color: #444444;
             }
-            .header-container { 
-                border-bottom: 2px solid #000000; 
-                padding-top: 0; 
-                margin-bottom: 20px; 
+            .header-container {
+                border-bottom: 2px solid #000000;
+                padding-top: 0;
+                margin-bottom: 20px;
             }
-            .profile-img { 
-                width: 140px; 
-                height: 175px; 
-            }
+            .profile-img { width: 140px; height: 175px; }
             details { display: block !important; }
-            details[open] .log-details-content, .log-details-content { 
-                display: block !important; 
-            }
+            details[open] .note-details-content, .note-details-content,
+            .paper-details-box, .zh-profile-body { display: block !important; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Dostępność WCAG 2.4.1: Ominięcie bloków powtarzalnych -->
+    <!-- WCAG 2.4.1 Skip Navigation Link -->
     <a href="#main-content" class="sr-only skip-link">Skip to main content</a>
 
     <header class="header-container">
         <div>
-            <h1>Wiktor Wilkołaski<span class="blinking-cursor" aria-hidden="true">_</span></h1>
-            <div class="meta-mono">Researcher in Technology Law, Information Security Governance & Applied Cryptographic Policy</div>
-            <div class="motto-text">// WHO DARES WINS</div>
+            <h1>Wiktor Wilkołaski</h1>
+            <div class="meta-mono">Researcher in Comparative Technology Law, Information Security Governance &amp; Applied Cryptographic Policy</div>
+            <div class="discipline-tagline">Comparative EU–US–PRC Technology Law · Post-Quantum Governance · Distributed AI</div>
             <div class="header-badges">
                 <a href="Academic%20CV%20Wiktor%20Wilkolaski.pdf" target="_blank" rel="noopener noreferrer" class="header-badge-link badge-highlight" aria-label="Academic CV PDF (opens in new tab)">
                     [ ACADEMIC CV (.PDF) ↗ ]
                 </a>
                 <a href="https://orcid.org/0009-0003-7810-9073" target="_blank" rel="noopener noreferrer" class="header-badge-link" aria-label="ORCID Profile (opens in new tab)">
-                    [ ORCID Profile ↗ ]
+                    [ ORCID ↗ ]
                 </a>
+                <a href="https://www.linkedin.com/in/wiktor-wilko%C5%82aski-183476325" target="_blank" rel="noopener noreferrer" class="header-badge-link" aria-label="LinkedIn Profile (opens in new tab)">
+                    [ LINKEDIN ↗ ]
+                </a>
+                <!-- Optional: uncomment once your Google Scholar / SSRN Author URLs are live -->
+                <!-- <a href="YOUR_SCHOLAR_URL" target="_blank" rel="noopener noreferrer" class="header-badge-link">[ GOOGLE SCHOLAR ↗ ]</a> -->
+                <!-- <a href="YOUR_SSRN_AUTHOR_URL" target="_blank" rel="noopener noreferrer" class="header-badge-link">[ SSRN AUTHOR ↗ ]</a> -->
                 <button type="button" class="theme-toggle-btn js-theme-toggle" aria-label="Toggle Dark Mode" aria-pressed="false" title="Switch Theme">
-                    [ SWITCH TO DARK ]
+                    [ DARK MODE ]
                 </button>
             </div>
         </div>
         <nav class="nav-links" aria-label="Primary Navigation">
-            <a href="#bio">Bio</a>
+            <a href="#bio">Profile</a>
             <a href="#experience">Experience</a>
             <a href="#agenda">Research</a>
             <a href="#publications">Publications</a>
-            <a href="#fieldwork">Fieldwork</a>
+            <a href="#engagement">Engagement</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
     <main id="main-content" tabindex="-1">
-        
-        <section class="intro-grid" id="bio" aria-labelledby="bio-heading">
-            <div>
-                <h2 id="bio-heading" class="sr-only">Executive Biography & Research Foundation</h2>
-                <p>
-                    <span class="meta-mono origin-label">// ORIGIN</span>
-                    My research path originates at the intersection of competitive high-stakes telemetry systems and doctrinal legal analysis, which evolved into a dedicated pursuit of deep tech law, post-quantum cryptographic migration governance, and systems-level vulnerability analysis. My core methodological approach combines ex-ante regulatory impact assessments (RIA) with empirical, functional comparative analysis across the EU, US, and PRC legal architectures.
-                </p>
-                <p>
-                    I am an Information Security Governance & Tech Law Researcher based in Warsaw, currently serving as Vice President of the Management Board and Co-Founder at the <strong>"SAVE THE CLICK" Foundation</strong>. Operating at the doctrinal interface between computer science and law, my work focuses on defining regulatory baselines across emerging frontiers, including post-quantum cryptography, AI civil liability (Revised PLD & AI Act), and distributed processing systems.
-                </p>
-                <p>
-                    My academic path is built on an <strong>Individually Accelerated Degree Pathway</strong> at the War Studies University (Akademia Sztuki Wojennej), concurrently compressing the final three years (Years 3, 4, and 5) of the 5-year uniform Master of Laws syllabus into a single academic year while maintaining a top academic record (Cumulative GPA: 4.9+/5.0).
-                </p>
-                <div class="notice-block">
-                    <span class="meta-mono notice-label">// CURRENT ACADEMIC HONOURS & FELLOWSHIPS (2025/2026)</span>
-                    Awarded the <strong>Minister of National Defence Scholarship</strong> (conferred to a maximum of 12 recipients nationwide for state security and legal theory), the <strong>Tadeusz Kutrzeba Commemorative Medal</strong> for distinguished contributions to technology law and cyber defence, alongside the <strong>Rector's Scholarship for Outstanding Academic Achievements</strong> (2024/2025, 2025/2026) and Dean's Honours List.
+
+        <section id="bio" aria-labelledby="bio-heading">
+            <div class="intro-grid">
+                <div>
+                    <h2 id="bio-heading" class="sr-only">Academic Profile &amp; Research Background</h2>
+                    <p>
+                        I am a comparative technology law and information security governance researcher based in Warsaw, Poland, examining how legal doctrine adapts to emerging computational and cryptographic systems across the European Union, the United States, and the People's Republic of China. My work pairs doctrinal legal analysis and ex-ante regulatory impact assessment (RIA) with reproducible technical stress-testing across post-quantum cryptography, distributed machine learning, and cross-border digital sovereignty.
+                    </p>
+                    <p>
+                        My focus on the boundary between software architecture and fundamental rights grew out of earlier practitioner-level familiarity with kernel-level client telemetry and competitive gaming integrity systems, evolving into formal scholarship on EU–US–PRC cyber governance, strict AI liability, and cryptographic migration standards. Alongside research, I serve as Co-Founder and Vice President of the Management Board at the <strong>"SAVE THE CLICK" Foundation</strong>, Invited Peer Reviewer for the <em>Journal of Cybersecurity</em> (Oxford University Press), and Certified Reviewer for the Association for Computing Machinery (ACM).
+                    </p>
+                    <p>
+                        I am completing a long-cycle Master of Laws (LL.M. equivalent, 2023–2027 expected) at the <strong>War Studies University (Akademia Sztuki Wojennej)</strong> in Warsaw via an institutionally approved <strong>Individually Accelerated Degree Pathway</strong>—compressing modules spanning three years (Years 3 and 4 completed, Year 5 in progress) of the five-year uniform curriculum into a single academic year while maintaining a cumulative GPA of 4.9+/5.0.
+                    </p>
+
+                    <details class="zh-profile-details">
+                        <summary lang="zh-Hans">中文简介 / Chinese Academic Profile</summary>
+                        <div class="zh-profile-body" lang="zh-Hans">
+                            维克托·维尔科瓦斯基（Wiktor Wilkołaski），波兰华沙军事艺术大学（War Studies University）法学硕士项目在读（个体加速培养计划，GPA 4.9+/5.0，预计2027年毕业），牛津大学与联合国教科文组织“人工智能、司法与法治”高管证书获得者，现任牛津大学出版社《网络安全杂志》（<em>Journal of Cybersecurity</em>）特邀审稿人及ACM认证审稿人。研究聚焦欧盟、美国与中国比较科技法、数字主权与跨境阻断冲突、分布式人工智能责任及后量子密码迁移治理。2025年8月应邀赴武汉大学国家网络安全学院参加第七届SciSec国际学术会议并作独立报告，论文发表于Springer LNCS。拟申请2027年秋季英文授课博士项目，并计划于第一学年系统修读法律汉语以深化中欧一手法律文献比较研究。
+                        </div>
+                    </details>
+
+                    <div class="notice-block">
+                        <span class="meta-mono notice-label">ACADEMIC HONOURS &amp; EXECUTIVE TRAINING (2024–2026)</span>
+                        Recipient of the <strong>Minister of National Defence Scholarship (2025/2026)</strong> (awarded to at most 12 recipients nationwide for legal theory and security scholarship), the <strong>Tadeusz Kutrzeba Commemorative Medal (2026)</strong>, the <strong>Rector's Scholarship for Outstanding Academic Achievements</strong> (2024/2025, 2025/2026), and the Dean's Honours List. Completed the <strong>University of Oxford &amp; UNESCO</strong> Executive Certificate in <em>AI, Justice, and the Rule of Law</em> (2026).
+                    </div>
+                </div>
+                <div class="profile-wrapper">
+                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge portrait">
+                        <img src="wiktor-wilkolaski-portrait-2026.jpg"
+                             alt="Wiktor Wilkołaski — Comparative Technology Law and Cryptographic Governance Researcher"
+                             class="profile-img"
+                             width="190"
+                             height="235"
+                             decoding="async"
+                             fetchpriority="high">
+                    </button>
                 </div>
             </div>
-            <div class="profile-wrapper">
-                <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge portrait">
-                    <img src="wiktor-wilkolaski-portrait-2026.jpg" 
-                         alt="Wiktor Wilkołaski - Deep Tech Law and Cybersecurity Governance Researcher" 
-                         class="profile-img" 
-                         width="190" 
-                         height="235" 
-                         decoding="async" 
-                         fetchpriority="high">
-                </button>
+
+            <!-- 10-Second Scannable Credentials Strip -->
+            <div class="highlights-strip" aria-label="Key Academic Credentials">
+                <div class="highlight-card">
+                    <span class="highlight-kicker">Academic Track</span>
+                    <div class="highlight-value">Accelerated LL.M. (GPA 4.9+/5.0) · Oxford &amp; UNESCO Certificate (2026)</div>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-kicker">International Venues</span>
+                    <div class="highlight-value">Springer LNCS (Wuhan Univ.) · TPRC54 · KU Leuven · Tilburg · EUROCRIM</div>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-kicker">Peer Review &amp; Moot</span>
+                    <div class="highlight-value">OUP <em>Journal of Cybersecurity</em> · ACM Certified Reviewer · PrusMoot Judge</div>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-kicker">Legislative Practice</span>
+                    <div class="highlight-value">Government Legislation Centre (RCL) · NIS 2 Drafting ("Excellent")</div>
+                </div>
             </div>
         </section>
 
         <section id="experience">
-            <h2>Professional & Legislative Experience</h2>
+            <h2>Academic Service, Legislative &amp; Professional Experience</h2>
             <ul class="content-list" role="list">
                 <li>
-                    <strong>Government Legislation Centre (Rządowe Centrum Legislacji - RCL)</strong><br>
-                    <span class="meta-mono">Legislative Intern | Department of Digital Affairs (Warsaw, 07.2025–08.2025)</span><br>
-                    Authored and tabled statutory amendments to primary cybersecurity acts transposing Directive (EU) 2022/2555 (NIS2 - UC32, Art. 67b): anchored technical assessment thresholds to CVSS metrics, introduced comparative multi-stakeholder advisory structures based on German and Austrian models, and drafted Art. 18 TFEU non-discrimination safeguards. Formulated constitutional defenses under Arts. 45 & 78 Polish Constitution against immediate enforceability clauses, restoring re-examination procedures (Art. 127 § 3 KPA). Recalibrated administrative penalties under Art. 73 KSC based on annual net turnover. <em>Completed with highest official evaluation: "Excellent".</em>
-                </li>
-                <li>
-                    <strong>"SAVE THE CLICK" Foundation (Fundacja "SAVE THE CLICK")</strong><br>
-                    <span class="meta-mono">Co-Founder & Vice President of the Management Board (09.2024–Present)</span><br>
-                    Leading public policy initiatives, regulatory consultations, and strategic doctrinal research on algorithmic accountability, intermediary platform liability under Regulation (EU) 2022/2065 (Digital Services Act), and data protection safeguards under Regulation (EU) 2016/679 (GDPR).
+                    <strong>Government Legislation Centre (Rządowe Centrum Legislacji — RCL)</strong><br>
+                    <span class="meta-mono">Legislative Intern, Department of Digital Affairs | Warsaw, Poland (07.2025–08.2025)</span><br>
+                    Drafted substantive statutory amendments to bill UC32 transposing Directive (EU) 2022/2555 (NIS 2): calibrated High-Risk Vendor exclusion thresholds (Art. 67b) to CVSS metrics, introduced multi-stakeholder expert panels modelled on German and Austrian practice, mitigated Art. 18 TFEU non-discrimination friction, and adapted Belgian Recital 114 jurisdictional criteria. Defended constitutional due-process guarantees (Arts. 45 &amp; 78 Polish Constitution; Art. 127 § 3 KPA) and recalibrated Art. 73 KSC administrative penalties to net annual turnover under Art. 34 NIS 2. <em>Awarded the highest official evaluation grade ("Excellent").</em>
                 </li>
                 <li>
                     <strong>Journal of Cybersecurity (Oxford University Press)</strong><br>
-                    <span class="meta-mono">Invited Peer Reviewer (07.2026–Present)</span><br>
-                    Commissioned to evaluate double-blind peer-reviewed scholarship addressing EU digital single market regulations, cryptographic agility frameworks, and sovereign cybersecurity policy.
+                    <span class="meta-mono">Invited Peer Reviewer | International (07.2026–Present)</span><br>
+                    Commissioned to conduct double-blind peer reviews of scholarly manuscripts addressing EU digital sovereignty, post-quantum cryptographic migration, and state surveillance governance.
                 </li>
                 <li>
                     <strong>Association for Computing Machinery (ACM)</strong><br>
-                    <span class="meta-mono">Certified Reviewer (09.2026–Present)</span><br>
-                    Formally accredited for international peer review across ACM Special Interest Groups (SIGs), international conferences, and affiliated computer science journals following completion of the ACM Reviewer Certification program.
+                    <span class="meta-mono">Certified Reviewer | International (09.2026–Present)</span><br>
+                    Formally accredited for peer review across ACM Special Interest Groups (SIGs), international conferences, and affiliated computer science journals following completion of the ACM Reviewer Certification curriculum.
                 </li>
                 <li>
-                    <strong>University of Oxford & UNESCO</strong><br>
-                    <span class="meta-mono">Executive Specialization: AI, Justice, and the Rule of Law (2026)</span><br>
-                    Certified operational grounding through the Saïd Business School, Blavatnik School of Government, and Faculty of Law covering algorithmic accountability, human rights benchmarks, and judicial AI deployment.
+                    <strong>PrusMoot International Law Moot Court Competition</strong><br>
+                    <span class="meta-mono">Moot Court Judge &amp; Legal Case Consultant | Poland (2025–2026)</span><br>
+                    Adjudicated Quarter-Final through Final rounds and evaluated written memorials modelled on International Court of Justice (ICJ) proceedings. Served as external legal consultant reviewing the Compromis (state responsibility under ARSIWA, treaty succession) and drafting due-process and generative-AI academic integrity rules.
+                </li>
+                <li>
+                    <strong>"SAVE THE CLICK" Foundation (Fundacja "SAVE THE CLICK")</strong><br>
+                    <span class="meta-mono">Co-Founder &amp; Vice President of the Management Board | Warsaw, Poland (09.2024–Present)</span><br>
+                    Directing legal research, regulatory consultations, and public-interest initiatives on algorithmic accountability, intermediary liability under Regulation (EU) 2022/2065 (Digital Services Act), and data protection under Regulation (EU) 2016/679 (GDPR).
+                </li>
+                <li>
+                    <strong>University of Oxford &amp; UNESCO</strong><br>
+                    <span class="meta-mono">Executive Certificate: AI, Justice, and the Rule of Law (2026)</span><br>
+                    Completed interdisciplinary training delivered through the Saïd Business School, Blavatnik School of Government, and Faculty of Law on algorithmic accountability, human-rights compliance, and judicial AI governance.
                 </li>
                 <li>
                     <strong>DeltaCom Service sp. z o.o.</strong><br>
-                    <span class="meta-mono">Junior Legal Specialist (06.2024–08.2024)</span><br>
-                    Executed regulatory compliance audits and property title due diligence for broadband telecommunications transmission infrastructure; evaluated legal risks regarding utility easements under the Polish Mega-Act (Megaustawa).
+                    <span class="meta-mono">Junior Legal Specialist | Warsaw, Poland (06.2024–08.2024)</span><br>
+                    Conducted title-register and contractual due diligence for broadband telecommunications infrastructure access and utility easements under the Polish Telecommunications Mega-Act.
                 </li>
             </ul>
         </section>
 
         <section id="agenda">
-            <h2>Core Research Agenda & Technical Foundation</h2>
+            <h2>Core Research Agenda &amp; Technical Foundation</h2>
             <p>
-                Rather than analyzing retroactive case law, my research focus is predictive, empirical, and stress-test-driven, concentrating on four primary pillars:
+                Combining rigorous doctrinal and judicial analysis with ex-ante regulatory impact assessment (RIA) and reproducible technical stress-testing, my research focuses on four interconnected pillars:
             </p>
             <ul class="content-list" role="list">
                 <li>
-                    <strong>Comparative Architectures of Cyber-Governance & Sovereign Tech:</strong> Conducting comparative, multijurisdictional analyses of primary statutory sources, national security mandates, and regulatory baselines across leading global technological blocks (EU NIS2/CRA, US Presidential EOs/NIST Standards, PRC TC260/CSL/DSL/MLPS 2.0). Stress-testing sovereign frameworks against post-quantum cryptographic disruption.
+                    <strong>Comparative Digital Sovereignty &amp; Cross-Border Blocking Conflicts (EU–US–PRC):</strong> Functional comparative study of primary statutory frameworks across Brussels, Washington, and Beijing—linking the EU GDPR, Data Act, NIS 2, and AI Act with US NIST/Executive Order baselines and China's revised Cybersecurity Law (CSL), Data Security Law (DSL), Personal Information Protection Law (PIPL), and reciprocal blocking rules.
                 </li>
                 <li>
-                    <strong>Liability Allocation in Decentralized & AI Architectures:</strong> Analyzing regulatory friction and the imputation of strict product liability under the Revised Product Liability Directive (PLD) and the EU AI Act concerning distributed machine learning architectures (Federated Learning).
+                    <strong>Post-Quantum Cryptographic Migration &amp; HNDL Governance:</strong> Translating Harvest-Now-Decrypt-Later (HNDL) interception risk and emerging standard divergence between NIST FIPS 203–205 and PRC OSCCA/ShangMi/NGCC cryptography into statutory security-of-processing duties, cryptographic agility schedules, and public international law obligations (including diplomatic inviolability under the 1961 VCDR and ARSIWA).
                 </li>
                 <li>
-                    <strong>Gaming Ecosystem Governance, Anti-Cheat Protocols & Client-Side Telemetry:</strong> Investigating statutory boundaries of ring-0 (kernel-level) anti-cheat drivers, continuous memory telemetry, and platform terms-of-service enforcement under GDPR, DSA, and the Revised PLD.
-                    <span class="venue">
-                        DOMAIN EXPERTISE: 5+ years Tier-1 competitive e-sports background (Grandmaster ranking, EU Top 10), providing practitioner-level forensic familiarity with proprietary game engine anti-tamper mechanisms, memory manipulation exploits, and kernel-space client integrity systems.
-                    </span>
+                    <strong>Liability &amp; Accountability in Distributed AI Architectures:</strong> Investigating how federated learning, Differential Privacy accounting bounds, and open-weight model fine-tuning test dataset controllership, outbound transfer triggers, and strict software product liability under the Revised Product Liability Directive (2024/2853) and EU AI Act.
                 </li>
                 <li>
-                    <strong>Technical Systems Analysis & Standards Engineering:</strong> Applied post-quantum cryptographic migration standards (NIST SP 800-series, FIPS 203/204/205), ISO/IEC 27001, PRC Standardization frameworks (TC260 GB/T, GM/T, MLPS 2.0). Kernel driver models (Windows/Linux), LaTeX typesetting, and POSIX/Git development environments.
+                    <strong>Kernel-Level Telemetry, Platform Governance &amp; Technical Standards:</strong> Examining statutory limits on ring-0 anti-cheat drivers and continuous client telemetry under GDPR, DSA, and strict product liability; grounded in working fluency across NIST SP 800-series / FIPS 203–205, ISO/IEC 27001, PRC TC260 (GB/T, GM/T, MLPS 2.0), Windows/Linux driver models, LaTeX, and Git/POSIX workflows.
                 </li>
             </ul>
         </section>
 
         <section id="publications">
-            <h2>Selected Publications, Conferences & Proceedings</h2>
-            
+            <h2>Publications, Conferences &amp; Working Manuscripts</h2>
+
             <div class="notice-block">
-                <span class="meta-mono notice-label">// DOCUMENT ACCESS</span>
-                Preprints, slides, and conference papers are indexed upon formal presentation, acceptance, or the expiration of publisher embargoes.
+                <span class="meta-mono notice-label">PREPRINT, BIBTEX &amp; MANUSCRIPT ACCESS</span>
+                Published works are linked via official DOIs and SSRN identifiers with one-click BibTeX citations. Complete drafts of working manuscripts are available to academic colleagues and prospective doctoral supervisors upon request.
             </div>
 
-            <ul class="content-list" role="list">
-                <li>
-                    <span class="status-badge status-completed">[ PUBLISHED ]</span><br>
-                    <strong>Wilkołaski, W.</strong> (Corresponding Author), & Badźmirowska-Masłowska, K., "Quantum Cybercrime: Challenges in the Age of Advancing Quantum Computing Across the European Union, United States of America, and People's Republic of China."
-                    <span class="venue">
-                        Science of Cyber Security (SciSec 2025), Lecture Notes in Computer Science (LNCS, Vol. 16211), Springer Nature. [Double-Blind Peer-Reviewed]<br>
-                        <em>DOI: 10.1007/978-981-95-4677-0_19</em><br>
-                        <a href="https://link.springer.com/chapter/10.1007/978-981-95-4677-0_19" target="_blank" rel="noopener noreferrer" aria-label="Read full paper on Springer (opens in new tab)">[ READ FULL PAPER ON SPRINGER ↗ ]</a>
-                    </span>
-                </li>
-                <li>
-                    <span class="status-badge status-completed">[ ACCEPTED (PRESENTED): AUG 2025 ]</span><br>
-                    Badźmirowska-Masłowska, K., <strong>Wilkołaski, W. (PRESENTING AUTHOR)</strong>, "Quantum Cybercrime: Challenges in the Age of Advancing Quantum Computing Across the European Union, United States of America, and People's Republic of China." 
-                    <span class="venue">National Cybersecurity Talent and Innovation Base (Wuhan University School of Cyber Science and Engineering), Wuhan, China.</span>
-                </li>
-                <li>
-                    <span class="status-badge status-completed">[ FORTHCOMING: 2026 ]</span><br>
-                    <strong>Wilkołaski, W.</strong>, "The 'Quantum Paradox' and 'Liability Based on Deterministic Risk': Examining Data Breach Liability, Duty of Care and Retroactivity in the European Union, United States of America, and People's Republic of China."
-                    <span class="venue">
-                        Technology and Regulation (TechReg), Special Issue [Accepted after Peer Review at Tilting Perspectives 2026, Tilburg University].<br>
-                        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6875399" target="_blank" rel="noopener noreferrer" aria-label="Read preprint on SSRN (opens in new tab)">[ READ PREPRINT ON SSRN (ID: 6875399) ↗ ]</a>
-                    </span>
-                </li>
-                <li>
-                    <span class="status-badge status-completed">[ PRESENTED: AUG 2026 ]</span><br>
-                    <strong>Wilkołaski, W.</strong>, "Reconstructing Liability in Distributed Architectures: The Revised PLD vs. Federated Machine Learning."
-                    <span class="venue">IFIP Summer School on Privacy and Data Management, KU Leuven Law Faculty, Belgium. [Double-Blind Peer-Reviewed]</span>
-                </li>
-                <li>
-                    <span class="status-badge status-completed">[ PRESENTED: SEPT 2026 ]</span><br>
-                    <strong>Wilkołaski, W.</strong> (Presenting Author), Badźmirowska-Masłowska, K., "Quantum Cyberspace Bifurcation: A Comparative Analysis of Regulatory Approaches to Quantum Technologies."
-                    <span class="venue">
-                        TPRC54: Research Conference on Communication, Information and Internet Policy, Washington, D.C., USA. [Double-Blind Peer-Reviewed]<br>
-                        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7475922" target="_blank" rel="noopener noreferrer" aria-label="Read abstract on SSRN (opens in new tab)">[ READ ABSTRACT ON SSRN (ID: 7475922) ↗ ]</a>
-                    </span>
-                </li>
-                <li>
-                    <span class="status-badge status-completed">[ PRESENTED: SEPT 2026 ]</span><br>
-                    Badźmirowska-Masłowska, K., & <strong>Wilkołaski, W.</strong>, "The UN Convention Against Cybercrime: Emerging Regulatory Dilemmas and Enforcement Bottlenecks."
-                    <span class="venue">EUROCRIM 2026, European Society of Criminology [Double-Blind Peer-Reviewed Oral Presentation].</span>
-                </li>
-                <li>
-                    <span class="status-badge status-upcoming">[ IN PRESS: 2026 ]</span><br>
-                    <strong>Wilkołaski, W.</strong>, "Redefining Seaworthiness: How Cyber Threats and Space Assets are Rewriting Maritime Law."
-                    <span class="venue">Per Mare Ad Astra: Space Technology, Governance and Law, Vol. IV, Polish Academy of Sciences (PAN). [Invited Paper, Peer-Reviewed]</span>
-                </li>
-                <li>
-                    <span class="status-badge status-artifact">[ WORKING PAPER / FORTHCOMING ]</span><br>
-                    <strong>Wilkołaski, W.</strong>, "Anti-Cheat Intrusiveness: Client-Side Kernel Telemetry and Fundamental Rights under the GDPR, DSA, and Revised Product Liability Directive."
-                    <span class="venue">Targeted Law & Technology Journal Submission (Working manuscript finalized; complete draft available upon request).</span>
-                </li>
-            </ul>
+            <div class="pub-filter-bar" role="group" aria-label="Filter publications by category">
+                <button type="button" class="pub-filter-btn js-pub-filter" data-filter="all" aria-pressed="true">[ ALL (10) ]</button>
+                <button type="button" class="pub-filter-btn js-pub-filter" data-filter="peer-reviewed" aria-pressed="false">[ PEER-REVIEWED (2) ]</button>
+                <button type="button" class="pub-filter-btn js-pub-filter" data-filter="conferences" aria-pressed="false">[ CONFERENCES &amp; PREPRINTS (5) ]</button>
+                <button type="button" class="pub-filter-btn js-pub-filter" data-filter="working" aria-pressed="false">[ WORKING MANUSCRIPTS (3) ]</button>
+            </div>
+
+            <div class="pub-group" data-category="peer-reviewed">
+                <h3 class="sub-heading">Peer-Reviewed Publications &amp; Invited Chapters</h3>
+                <ul class="content-list" role="list">
+                    <li>
+                        <span class="status-badge status-published">[ PUBLISHED · SPRINGER LNCS ]</span><br>
+                        <strong>Wilkołaski, W.</strong> (Corresponding &amp; Sole Presenting Author), &amp; Badźmirowska-Masłowska, K., "Quantum Cybercrime: Challenges in the Age of Advancing Quantum Computing Across the European Union, United States of America, and People's Republic of China."
+                        <span class="venue">
+                            <em>Science of Cyber Security (SciSec 2025)</em>, Lecture Notes in Computer Science (LNCS, Vol. 16211), Springer Nature [Double-Blind Peer-Reviewed]. Presented at the National Cybersecurity Talent and Innovation Base, Wuhan University School of Cyber Science and Engineering, China (August 2025).<br>
+                            DOI: 10.1007/978-981-95-4677-0_19
+                        </span>
+                        <div class="paper-actions">
+                            <a href="https://link.springer.com/chapter/10.1007/978-981-95-4677-0_19" target="_blank" rel="noopener noreferrer" class="paper-action-link" aria-label="Read full paper on Springer (opens in new tab)">[ SPRINGER DOI ↗ ]</a>
+                            <button type="button" class="bibtex-copy-btn js-copy-bibtex" data-bibtex-id="bib-scisec2025">[ COPY BIBTEX ]</button>
+                            <span class="bibtex-feedback" role="status" aria-live="polite"></span>
+                        </div>
+                        <details class="paper-details">
+                            <summary>Abstract &amp; BibTeX</summary>
+                            <div class="paper-details-box">
+                                Comparative examination of criminal-law, cybersecurity, and cryptographic-migration responses to quantum-enabled threats across the European Union, the United States, and the People's Republic of China, identifying statutory gaps in anticipatory data protection and cross-border enforcement.
+                                <pre class="bibtex-pre" id="bib-scisec2025">@inproceedings{wilkolaski2025quantum,
+  author    = {Wilko{\l}aski, Wiktor and Bad{\'z}mirowska-Mas{\l}owska, Katarzyna},
+  title     = {Quantum Cybercrime: Challenges in the Age of Advancing Quantum Computing Across the European Union, United States of America, and People's Republic of China},
+  booktitle = {Science of Cyber Security (SciSec 2025)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16211},
+  publisher = {Springer Nature},
+  year      = {2025},
+  doi       = {10.1007/978-981-95-4677-0_19}
+}</pre>
+                            </div>
+                        </details>
+                    </li>
+                    <li>
+                        <span class="status-badge status-forthcoming">[ IN PRESS · INVITED CHAPTER ]</span><br>
+                        <strong>Wilkołaski, W.</strong>, "Redefining Seaworthiness: How Cyber Threats and Space Assets are Rewriting Maritime Law."
+                        <span class="venue">
+                            <em>Per Mare Ad Astra: Space Technology, Governance and Law</em>, Vol. IV, Polish Academy of Sciences (PAN) [Invited Paper, Peer-Reviewed].
+                        </span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="pub-group" data-category="conferences">
+                <h3 class="sub-heading">Selected International Conference Papers &amp; SSRN Preprints</h3>
+                <ul class="content-list" role="list">
+                    <li>
+                        <span class="status-badge status-published">[ PRESENTED · SEPT 2026 · SSRN ]</span><br>
+                        <strong>Wilkołaski, W.</strong> (Presenting Author), &amp; Badźmirowska-Masłowska, K., "Regulatory Divergence in Quantum Cyberspace: A Comparative Analysis of Regulatory Approaches to Quantum Technologies."
+                        <span class="venue">
+                            TPRC54: Research Conference on Communication, Information and Internet Policy, Washington, D.C., USA [Double-Blind Peer-Reviewed].
+                        </span>
+                        <div class="paper-actions">
+                            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7475922" target="_blank" rel="noopener noreferrer" class="paper-action-link" aria-label="Read paper on SSRN (opens in new tab)">[ SSRN 7475922 ↗ ]</a>
+                            <button type="button" class="bibtex-copy-btn js-copy-bibtex" data-bibtex-id="bib-tprc54">[ COPY BIBTEX ]</button>
+                            <span class="bibtex-feedback" role="status" aria-live="polite"></span>
+                        </div>
+                        <details class="paper-details">
+                            <summary>Abstract &amp; BibTeX</summary>
+                            <div class="paper-details-box">
+                                Comparative regulatory analysis of diverging post-quantum cryptography and quantum-technology governance tracks across the EU, US, and PRC, evaluating institutional interoperability friction and compliance pathways.
+                                <pre class="bibtex-pre" id="bib-tprc54">@misc{wilkolaski2026regulatory,
+  author       = {Wilko{\l}aski, Wiktor and Bad{\'z}mirowska-Mas{\l}owska, Katarzyna},
+  title        = {Regulatory Divergence in Quantum Cyberspace: A Comparative Analysis of Regulatory Approaches to Quantum Technologies},
+  howpublished = {Presented at TPRC54 (Washington, D.C.); SSRN Working Paper 7475922},
+  year         = {2026},
+  url          = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7475922}
+}</pre>
+                            </div>
+                        </details>
+                    </li>
+                    <li>
+                        <span class="status-badge status-published">[ PRESENTED · SEPT 2026 ]</span><br>
+                        Badźmirowska-Masłowska, K., &amp; <strong>Wilkołaski, W.</strong>, "The UN Convention Against Cybercrime: Emerging Regulatory Dilemmas and Enforcement Bottlenecks."
+                        <span class="venue">
+                            EUROCRIM 2026, Annual Conference of the European Society of Criminology [Double-Blind Peer-Reviewed Oral Presentation].
+                        </span>
+                    </li>
+                    <li>
+                        <span class="status-badge status-published">[ PRESENTED · AUG 2026 ]</span><br>
+                        <strong>Wilkołaski, W.</strong>, "Reconstructing Liability in Distributed Architectures: The Revised PLD vs. Federated Learning."
+                        <span class="venue">
+                            21st IFIP Summer School on Privacy and Identity Management, KU Leuven Faculty of Law, Belgium [Double-Blind Peer-Reviewed].
+                        </span>
+                    </li>
+                    <li>
+                        <span class="status-badge status-published">[ PRESENTED · JUNE 2026 · SSRN PREPRINT ]</span><br>
+                        <strong>Wilkołaski, W.</strong>, "The 'Quantum Paradox' and 'Liability Based on Deterministic Risk': Examining Data Breach Liability, Duty of Care, and Retroactivity in the European Union, United States of America, and People's Republic of China."
+                        <span class="venue">
+                            Presented at the 9th Biennial Tilting Perspectives Conference, Tilburg University, Netherlands [Double-Blind Peer-Reviewed]. Working paper archived on SSRN (currently under revision toward a focused EU legal analysis).
+                        </span>
+                        <div class="paper-actions">
+                            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6875399" target="_blank" rel="noopener noreferrer" class="paper-action-link" aria-label="Read preprint on SSRN (opens in new tab)">[ SSRN 6875399 ↗ ]</a>
+                            <button type="button" class="bibtex-copy-btn js-copy-bibtex" data-bibtex-id="bib-tilting2026">[ COPY BIBTEX ]</button>
+                            <span class="bibtex-feedback" role="status" aria-live="polite"></span>
+                        </div>
+                        <details class="paper-details">
+                            <summary>Abstract &amp; BibTeX</summary>
+                            <div class="paper-details-box">
+                                Investigates how Harvest-Now-Decrypt-Later (HNDL) threats challenge retrospective data-breach liability, statutory standards of care, and non-retroactivity doctrines, proposing a deterministic-risk framework for cryptographic migration duties.
+                                <pre class="bibtex-pre" id="bib-tilting2026">@misc{wilkolaski2026quantumparadox,
+  author       = {Wilko{\l}aski, Wiktor},
+  title        = {The 'Quantum Paradox' and 'Liability Based on Deterministic Risk': Examining Data Breach Liability, Duty of Care, and Retroactivity in the European Union, United States of America, and People's Republic of China},
+  howpublished = {Presented at the 9th Biennial Tilting Perspectives Conference (Tilburg University); SSRN Working Paper 6875399},
+  year         = {2026},
+  url          = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6875399}
+}</pre>
+                            </div>
+                        </details>
+                    </li>
+                    <li>
+                        <span class="status-badge status-published">[ PRESENTED · 2025 ]</span><br>
+                        <strong>Wilkołaski, W.</strong>, "Towards Quantum-Resilient Systems: Introducing the AI-Enhanced Cryptographic Agility Framework (AI-ECAF) Empowered by Post-Quantum Cryptography."
+                        <span class="venue">
+                            AI Frontiers in Cybersecurity and Infrastructure Protection, Warsaw, Poland.
+                        </span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="pub-group" data-category="working">
+                <h3 class="sub-heading">Working Manuscripts</h3>
+                <ul class="content-list" role="list">
+                    <li>
+                        <span class="status-badge status-working">[ WORKING MANUSCRIPT ]</span><br>
+                        <strong>Wilkołaski, W.</strong>, "Diplomatic Inviolability and Harvest-Now, Decrypt-Later Surveillance: Reassessing Articles 24 and 27 of the 1961 Vienna Convention on Diplomatic Relations and State Responsibility."
+                        <span class="venue">Advanced journal manuscript in preparation for international-law submission (draft available upon request).</span>
+                    </li>
+                    <li>
+                        <span class="status-badge status-working">[ WORKING MANUSCRIPT ]</span><br>
+                        <strong>Wilkołaski, W.</strong>, "The Consent Paradox: Ring 0 Telemetry, 'Digital Death', and Fundamental Rights under the GDPR, DSA, and Revised Product Liability Directive."
+                        <span class="venue">Targeted law and technology journal submission (complete draft available upon request).</span>
+                    </li>
+                    <li>
+                        <span class="status-badge status-working">[ WORKING MANUSCRIPT ]</span><br>
+                        <strong>Wilkołaski, W.</strong>, "Legal Lacunae: Modern Cyber Threats Targeting International Aviation Beyond the Scope of the Beijing Convention."
+                        <span class="venue">Targeted international aviation law journal submission (complete draft available upon request).</span>
+                    </li>
+                </ul>
+            </div>
 
             <div class="download-buttons-container">
-                <a href="Academic%20CV%20Wiktor%20Wilkolaski.pdf" download="Academic_CV_Wiktor_Wilkolaski.pdf" class="download-btn download-btn-accent">
-                    [DOWNLOAD] Academic Curriculum Vitae (.PDF)
+                <a href="Academic%20CV%20Wiktor%20Wilkolaski.pdf" download="Wiktor_Wilkolaski_Academic_CV.pdf" class="download-btn download-btn-accent">
+                    [ DOWNLOAD ] Academic Curriculum Vitae (.PDF)
                 </a>
                 <a href="wiktor-wilkolaski-portfolio-2026.pdf" download="wiktor-wilkolaski-portfolio-2026.pdf" class="download-btn">
-                    [DOWNLOAD] Full Academic & Professional Portfolio (.PDF)
+                    [ DOWNLOAD ] Full Academic Portfolio (.PDF)
                 </a>
             </div>
         </section>
 
-        <section id="fieldwork">
-            <h2>Fieldwork Logs & Research Sites</h2>
-            <p class="meta-mono fieldwork-desc">// Verbatim visual evidence index (Warsaw / Tilburg / Wuhan / Leuven)</p>
-            
-            <div class="fieldwork-grid">
-                
-                <!-- LOG_01 -->
+        <section id="engagement">
+            <h2>Academic Engagement, Conferences &amp; Honours</h2>
+            <p class="meta-mono gallery-desc">Selected institutional visits, conference presentations, and academic distinctions (Warsaw · Wuhan · Tilburg · Leuven)</p>
+
+            <div class="gallery-grid">
+
                 <figure>
                     <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge War Studies University conferment photograph">
-                        <img src="war-studies-university-warsaw-2026.jpg" alt="War Studies University Conferment Ceremony" class="fieldwork-img" width="600" height="400" loading="lazy" decoding="async">
+                        <img src="war-studies-university-warsaw-2026.jpg" alt="War Studies University Conferment Ceremony" class="gallery-img" width="600" height="400" loading="lazy" decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_01: WARSAW, PL</strong>
-                                <span class="status-badge status-completed">[ VERIFIED ]</span>
+                            <div class="entry-header">
+                                <strong>WARSAW, PL</strong>
+                                <span class="status-badge status-published">HONOURS</span>
                             </div>
-                            War Studies University Club. Minister of National Defence Scholarship & Tadeusz Kutrzeba Commemorative Medal.
+                            War Studies University. Conferment of the Minister of National Defence Scholarship and Tadeusz Kutrzeba Commemorative Medal.
                         </div>
                     </figcaption>
                 </figure>
 
-                <!-- LOG_02: Czysty znacznik bez inline onerror (CSP Compliant) -->
                 <figure>
                     <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge academic ceremony stage photograph">
-                        <img src="academic-ceremony-warsaw-2026.jpg" 
-                             alt="Official academic ceremony stage in Warsaw" 
-                             class="fieldwork-img" 
-                             width="600" 
-                             height="400" 
-                             loading="lazy" 
+                        <img src="academic-ceremony-warsaw-2026.jpg"
+                             alt="Official academic ceremony stage in Warsaw"
+                             class="gallery-img"
+                             width="600"
+                             height="400"
+                             loading="lazy"
                              decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_02: WARSAW, PL</strong>
-                                <span class="status-badge status-completed">[ VERIFIED ]</span>
+                            <div class="entry-header">
+                                <strong>WARSAW, PL</strong>
+                                <span class="status-badge status-published">CEREMONY</span>
                             </div>
-                            Official academic ceremony stage. Formal public recognition of accelerated research pathway and academic excellence.
+                            Formal university ceremony recognising the individually accelerated LL.M. research pathway and academic standing.
                         </div>
                     </figcaption>
                 </figure>
 
-                <!-- LOG_03 -->
                 <figure>
-                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge medal artifact inspection view">
-                        <img src="tadeusz-kutrzeba-medal-artifact.jpg" alt="Tadeusz Kutrzeba Commemorative Medal Artifact" class="fieldwork-img" width="600" height="400" loading="lazy" decoding="async">
+                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge Tadeusz Kutrzeba Medal photograph">
+                        <img src="tadeusz-kutrzeba-medal-artifact.jpg" alt="Tadeusz Kutrzeba Commemorative Medal and Rector Conferment Act" class="gallery-img" width="600" height="400" loading="lazy" decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_03: WARSAW, PL</strong>
-                                <span class="status-badge status-artifact">[ ARTIFACT ]</span>
+                            <div class="entry-header">
+                                <strong>WARSAW, PL</strong>
+                                <span class="status-badge status-working">DISTINCTION</span>
                             </div>
-                            Documented artifact: Tadeusz Kutrzeba Commemorative Medal and official conferment act signed by the Rector (June 2026).
+                            Tadeusz Kutrzeba Commemorative Medal and official conferment act signed by the Rector (June 2026).
                         </div>
                     </figcaption>
                 </figure>
 
-                <!-- LOG_04 -->
                 <figure>
-                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge Tilburg University conference site photograph">
-                        <img src="tilburg-university-conference.jpg" alt="Tilburg University Campus Flags" class="fieldwork-img" width="600" height="400" loading="lazy" decoding="async">
+                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge Tilburg University conference photograph">
+                        <img src="tilburg-university-conference.jpg" alt="Tilburg University Campus during Tilting Perspectives" class="gallery-img" width="600" height="400" loading="lazy" decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_04: TILBURG, NL</strong>
-                                <span class="status-badge status-completed">[ VERIFIED ]</span>
+                            <div class="entry-header">
+                                <strong>TILBURG, NL</strong>
+                                <span class="status-badge status-published">CONFERENCE</span>
                             </div>
-                            Tilburg University Campus. 9th Biennial Tilting Perspectives Conference.
+                            Tilburg University Campus. 9th Biennial Tilting Perspectives Conference (June 2026).
                         </div>
                     </figcaption>
                 </figure>
 
-                <!-- LOG_05 -->
                 <figure>
-                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge SciSec presentation site photograph">
-                        <img src="wuhan-university-scisec-2025.jpg" alt="Wuhan University Presentation Site for SciSec" class="fieldwork-img" width="600" height="400" loading="lazy" decoding="async">
+                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge Wuhan University SciSec 2025 photograph">
+                        <img src="wuhan-university-scisec-2025.jpg" alt="Wuhan University School of Cyber Science and Engineering — SciSec 2025" class="gallery-img" width="600" height="400" loading="lazy" decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_05: WUHAN, PRC</strong>
-                                <span class="status-badge status-completed">[ VERIFIED ]</span>
+                            <div class="entry-header">
+                                <strong>WUHAN, PRC</strong>
+                                <span class="status-badge status-published">SCISEC 2025</span>
                             </div>
-                            Wuhan University School of Cyber Science and Engineering. SciSec International briefing site (August 2025).
+                            Wuhan University School of Cyber Science and Engineering. Presentation at the 7th International Conference on Science of Cyber Security (August 2025).
                         </div>
 
-                        <details class="log-details">
-                            <summary>&gt; DECRYPT FIELD NOTES</summary>
-                            <div class="log-details-content">
-                                <p><strong>Overview:</strong><br>
-                                A view inside the National Cyber Security Talent and Innovation Base, an institutional hub where academic education, technological research, and national strategy converge. The visual layout of the lobby reflects the core principles, operational values, and long-term goals that shape China's approach to the digital age.</p>
-                                
-                                <p><strong>Principles & Goals Decoded:</strong></p>
-                                <ul>
-                                    <li><strong>Collective Unity as a Foundation:</strong> The main slogan starts with the traditional idiom "众志成城" (Zhòngzhì chéngchéng – "wills united form a fortress"). It underscores their foundational principle: cyber security is not seen merely as a technical challenge for specialists, but as a collective, society-wide responsibility that relies on national cohesion.</li>
-                                    <li><strong>Network Excellence as the Ultimate Objective:</strong> The second part of the slogan, "无网不胜" (Wúwǎng bùshèng – "with the network, victory/success is assured"), clearly defines their strategic goal. Mastery of network space and technological self-reliance are viewed as critical prerequisites for national success and resilience in the modern world.</li>
-                                    <li><strong>The Symbiosis of Strength and Innovation:</strong> The graphic of the clenched fist combined with the concept of "拓新" (Tuòxīn – "Innovation") illustrates their operational ethos. Innovation is not pursued in isolation; it is directly coupled with the idea of national strength and the proactive defense of digital infrastructure.</li>
-                                    <li><strong>Strength as a Core Determinant:</strong> The dominant red installation and the recurring motif of the fist explicitly communicate that strength—both technological and collective—is a fundamental goal. From their perspective, achieving comprehensive strength in cyberspace is the only definitive way to guarantee national sovereignty, stability, and peaceful development in a highly interconnected world.</li>
-                                    <li><strong>Institutional Alignment:</strong> The presence of this modern installation within the National Base highlights the integration of top-tier academic talent into state-level innovation frameworks. The goal is to foster an environment where technical breakthroughs are aligned with national strategic interests.</li>
-                                </ul>
-
-                                <p><strong>Key Takeaway:</strong><br>
-                                The imagery outlines a clear strategic vision: the synthesis of traditional collective unity, cutting-edge innovation, and comprehensive network strength, establishing a framework where technical advancement directly serves national stability and progress.</p>
-                                
-                                <button type="button" class="collapse-btn js-close-details">[ COLLAPSE NOTES ]</button>
+                        <details class="note-details">
+                            <summary>Conference Note: SciSec 2025 at Wuhan University</summary>
+                            <div class="note-details-content">
+                                <p>Presenting at the 7th International Conference on Science of Cyber Security (SciSec 2025), hosted at Wuhan University's School of Cyber Science and Engineering within the National Cybersecurity Talent and Innovation Base, provided a valuable venue for direct dialogue between comparative legal researchers and applied cryptographers.</p>
+                                <p>Discussions following our comparative EU–US–PRC quantum cybersecurity paper highlighted how closely statutory compliance timelines, post-quantum migration standards, and cross-border interoperability depend on sustained interdisciplinary collaboration between European and Chinese academic centres.</p>
+                                <button type="button" class="collapse-btn js-close-details">[ CLOSE NOTE ]</button>
                             </div>
                         </details>
                     </figcaption>
                 </figure>
 
-                <!-- LOG_06: Czysty znacznik bez inline onerror (CSP Compliant) -->
                 <figure>
-                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge Wuhan NCC base photograph">
-                        <img src="wuhan-ncc-base-2025.jpg" 
-                             alt="National Cybersecurity Talent and Innovation Base in Wuhan" 
-                             class="fieldwork-img" 
-                             width="600" 
-                             height="400" 
-                             loading="lazy" 
+                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge National Cybersecurity Base Wuhan photograph">
+                        <img src="wuhan-ncc-base-2025.jpg"
+                             alt="National Cybersecurity Talent and Innovation Base in Wuhan"
+                             class="gallery-img"
+                             width="600"
+                             height="400"
+                             loading="lazy"
                              decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_06: WUHAN, PRC</strong>
-                                <span class="status-badge status-completed">[ VERIFIED ]</span>
+                            <div class="entry-header">
+                                <strong>WUHAN, PRC</strong>
+                                <span class="status-badge status-published">SCISEC 2025</span>
                             </div>
-                            National Cybersecurity Talent and Innovation Base (NCC). Science of Cybersecurity Conference (August 2025).
+                            National Cybersecurity Talent and Innovation Base, Wuhan. Venue of the SciSec 2025 international sessions (August 2025).
                         </div>
                     </figcaption>
                 </figure>
 
-                <!-- LOG_07 -->
                 <figure>
-                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge KU Leuven keynote auditorium photograph">
-                        <img src="ku-leuven-ifip-2026-keynote.jpg" alt="KU Leuven Lecture Hall Keynote Session" class="fieldwork-img" width="600" height="400" loading="lazy" decoding="async">
+                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge KU Leuven auditorium photograph">
+                        <img src="ku-leuven-ifip-2026-keynote.jpg" alt="KU Leuven Faculty of Law Auditorium — IFIP Summer School" class="gallery-img" width="600" height="400" loading="lazy" decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_07: LEUVEN, BE</strong>
-                                <span class="status-badge status-completed">[ VERIFIED ]</span>
+                            <div class="entry-header">
+                                <strong>LEUVEN, BE</strong>
+                                <span class="status-badge status-published">IFIP 2026</span>
                             </div>
-                            KU Leuven Law Faculty and Criminology Auditorium. Delivery of research paper regarding liability in distributed architectures at the 21st IFIP Summer School (August 2026).
+                            KU Leuven Faculty of Law and Criminology. Presentation on distributed AI liability and federated learning at the 21st IFIP Summer School (August 2026).
                         </div>
                     </figcaption>
                 </figure>
 
-                <!-- LOG_08: Czysty znacznik bez inline onerror (CSP Compliant) -->
                 <figure>
-                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge KU Leuven defense presentation photograph">
-                        <img src="ku-leuven-ifip-2026-presentation.jpg" 
-                             alt="Presentation Session at KU Leuven" 
-                             class="fieldwork-img" 
-                             width="600" 
-                             height="400" 
-                             loading="lazy" 
+                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge KU Leuven presentation session photograph">
+                        <img src="ku-leuven-ifip-2026-presentation.jpg"
+                             alt="Plenary Q&amp;A Session at KU Leuven IFIP Summer School"
+                             class="gallery-img"
+                             width="600"
+                             height="400"
+                             loading="lazy"
                              decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_08: LEUVEN, BE</strong>
-                                <span class="status-badge status-completed">[ VERIFIED ]</span>
+                            <div class="entry-header">
+                                <strong>LEUVEN, BE</strong>
+                                <span class="status-badge status-published">IFIP 2026</span>
                             </div>
-                            KU Leuven Law Faculty and Criminology Auditorium. Live technical defense and plenary debate.
+                            KU Leuven Faculty of Law. Plenary discussion on the Revised Product Liability Directive (2024/2853) and federated architectures.
                         </div>
                     </figcaption>
                 </figure>
 
-                <!-- LOG_09 -->
                 <figure>
-                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge official speaker credential view">
-                        <img src="ku-leuven-ifip-2026-artifact.jpg" alt="Official Delegate Badge and Terminal at KU Leuven" class="fieldwork-img" width="600" height="400" loading="lazy" decoding="async">
+                    <button type="button" class="img-btn-wrapper js-lightbox-trigger" aria-haspopup="dialog" title="Click to enlarge IFIP delegate badge photograph">
+                        <img src="ku-leuven-ifip-2026-artifact.jpg" alt="Official Speaker Delegate Badge at KU Leuven IFIP Summer School" class="gallery-img" width="600" height="400" loading="lazy" decoding="async">
                     </button>
                     <figcaption>
                         <div class="short-caption">
-                            <div class="log-header">
-                                <strong>LOG_09: LEUVEN, BE</strong>
-                                <span class="status-badge status-artifact">[ ARTIFACT ]</span>
+                            <div class="entry-header">
+                                <strong>LEUVEN, BE</strong>
+                                <span class="status-badge status-working">CREDENTIAL</span>
                             </div>
-                            Documented speaker credential: Official KU Leuven / IFIP / Platform Privatheit / LICORICE delegate badge (August 2026).
+                            Delegate credential from the 21st IFIP Summer School on Privacy and Identity Management, KU Leuven (August 2026).
                         </div>
                     </figcaption>
                 </figure>
@@ -1182,23 +1559,20 @@
             </div>
         </section>
 
-        <!-- Hardened Research Collaboration Conversion Funnel -->
         <section id="contact" class="cta-container">
-            <h2>STATUS: OPEN FOR RESEARCH COLLABORATION</h2>
-            <p>Actively seeking academic partnerships, joint research initiatives, and doctoral / policy research opportunities at the intersection of deep tech law and cybersecurity governance.</p>
-            
+            <h2>Research Collaboration &amp; Doctoral Enquiries</h2>
+            <p>I welcome correspondence regarding doctoral research supervision, international visiting fellowships, peer-review invitations, and collaborative scholarship at the intersection of comparative technology law, post-quantum cryptography, and distributed AI governance.</p>
+
             <div class="contact-actions-wrapper">
-                <span class="meta-mono">// DIRECT COMMUNICATION CHANNELS</span>
-                
                 <div class="contact-buttons-row">
-                    <a href="mailto:wiktor042004@gmail.com?subject=Research%20Collaboration%20Inquiry" class="cta-btn">
-                        &gt; SEND INQUIRY VIA EMAIL
+                    <a href="mailto:wiktor042004@gmail.com?subject=Academic%20Research%20Enquiry" class="cta-btn">
+                        [ SEND EMAIL ]
                     </a>
                     <button type="button" class="cta-btn js-action-copy" data-email="wiktor042004@gmail.com">
-                        &gt; COPY EMAIL ADDRESS
+                        [ COPY EMAIL ADDRESS ]
                     </button>
                 </div>
-                
+
                 <div class="contact-feedback js-contact-feedback" role="status" aria-live="polite"></div>
             </div>
         </section>
@@ -1208,17 +1582,17 @@
     <footer>
         <div class="footer-layout">
             <div>
-                <strong>Contact:</strong> <a href="#contact">Direct Inquiry</a> | <a href="mailto:wiktor042004@gmail.com">wiktor042004@gmail.com</a>
+                <strong>Contact:</strong> <a href="mailto:wiktor042004@gmail.com">wiktor042004@gmail.com</a>
                 <br>
                 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/wiktor-wilko%C5%82aski-183476325" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile (opens in new tab)">wiktor-wilkolaski ↗</a>
             </div>
             <div class="footer-meta">
                 <strong>ORCID:</strong> <a href="https://orcid.org/0009-0003-7810-9073" target="_blank" rel="noopener noreferrer" aria-label="ORCID Profile (opens in new tab)">0009-0003-7810-9073 ↗</a><br>
-                <strong>Curriculum Vitae:</strong> <a href="Academic%20CV%20Wiktor%20Wilkolaski.pdf" target="_blank" rel="noopener noreferrer" aria-label="Academic CV PDF (opens in new tab)">[Academic CV .PDF ↗]</a>
+                <strong>Curriculum Vitae:</strong> <a href="Academic%20CV%20Wiktor%20Wilkolaski.pdf" target="_blank" rel="noopener noreferrer" aria-label="Academic CV PDF (opens in new tab)">Academic CV (.PDF) ↗</a>
             </div>
         </div>
         <p class="footer-copyright">
-            &copy; 2026 Wiktor Wilkołaski. Architectural hardening applied.
+            &copy; 2026 Wiktor Wilkołaski · Warsaw, Poland
         </p>
     </footer>
 
@@ -1226,12 +1600,12 @@
 
     <dialog id="lightbox-dialog" class="lightbox-dialog" aria-modal="true" aria-label="Image inspection viewer">
         <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image preview">&times;</button>
-        <div id="lightbox-img-wrapper"></div> 
+        <div id="lightbox-img-wrapper"></div>
         <div class="lightbox-caption-container" id="lightbox-caption"></div>
     </dialog>
 
     <script>
-        // Centralny kontroler fallbacków obrazów (zachowane oryginalne mapowania ścieżek)
+        // Central image fallback controller preserving repository asset mappings
         (function() {
             const fallbackMap = {
                 'academic-ceremony-warsaw-2026.jpg': ['academic%20ceremony%20warsaw%202026.jpg'],
@@ -1248,11 +1622,11 @@
                 if (target && target.tagName && target.tagName.toLowerCase() === 'img') {
                     const originalSrc = target.getAttribute('src');
                     const cleanName = originalSrc ? originalSrc.split('/').pop() : '';
-                    
+
                     if (fallbackMap[cleanName]) {
                         const attempts = parseInt(target.dataset.fallbackAttempt || '0', 10);
                         const fallbacks = fallbackMap[cleanName];
-                        
+
                         if (attempts < fallbacks.length) {
                             target.dataset.fallbackAttempt = (attempts + 1).toString();
                             target.src = fallbacks[attempts];
@@ -1263,13 +1637,13 @@
         })();
 
         document.addEventListener('DOMContentLoaded', function() {
-            
-            // Kontroler przełącznika motywów
+
+            // Theme toggle controller
             const themeToggleBtn = document.querySelector('.js-theme-toggle');
-            
+
             function updateThemeButton(isDark) {
                 if (themeToggleBtn) {
-                    themeToggleBtn.textContent = isDark ? '[ SWITCH TO LIGHT ]' : '[ SWITCH TO DARK ]';
+                    themeToggleBtn.textContent = isDark ? '[ LIGHT MODE ]' : '[ DARK MODE ]';
                     themeToggleBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
                 }
             }
@@ -1285,7 +1659,45 @@
                 });
             }
 
-            // Płynne zwijanie notatek terenowych
+            // Publication category filter controller
+            const filterBtns = document.querySelectorAll('.js-pub-filter');
+            const pubGroups = document.querySelectorAll('.pub-group');
+
+            filterBtns.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const selected = this.getAttribute('data-filter');
+                    filterBtns.forEach(function(b) {
+                        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+                    });
+                    pubGroups.forEach(function(group) {
+                        const cat = group.getAttribute('data-category');
+                        group.hidden = (selected !== 'all' && cat !== selected);
+                    });
+                });
+            });
+
+            // One-click BibTeX copy buttons
+            document.querySelectorAll('.js-copy-bibtex').forEach(function(btn) {
+                btn.addEventListener('click', async function() {
+                    const bibId = this.getAttribute('data-bibtex-id');
+                    const preEl = bibId ? document.getElementById(bibId) : null;
+                    const statusEl = this.parentElement ? this.parentElement.querySelector('.bibtex-feedback') : null;
+                    if (!preEl) return;
+
+                    try {
+                        await navigator.clipboard.writeText(preEl.textContent.trim());
+                        if (statusEl) statusEl.textContent = 'BibTeX copied';
+                    } catch (err) {
+                        if (statusEl) statusEl.textContent = 'Open Abstract & BibTeX below';
+                    }
+
+                    if (statusEl) {
+                        setTimeout(function() { statusEl.textContent = ''; }, 3000);
+                    }
+                });
+            });
+
+            // Smooth collapse for expandable conference notes
             document.querySelectorAll('.js-close-details').forEach(function(btn) {
                 btn.addEventListener('click', function(e) {
                     const detailsElement = e.target.closest('details');
@@ -1293,14 +1705,14 @@
                         detailsElement.removeAttribute('open');
                         const figureElement = detailsElement.closest('figure');
                         if (figureElement) {
-                            const y = figureElement.getBoundingClientRect().top + window.scrollY - 80; 
-                            window.scrollTo({top: y, behavior: 'smooth'});
+                            const y = figureElement.getBoundingClientRect().top + window.scrollY - 80;
+                            window.scrollTo({ top: y, behavior: 'smooth' });
                         }
                     }
                 });
             });
 
-            // Kontroler przycisku powrotu na górę z buforowaniem requestAnimationFrame (ochrona INP)
+            // Back-to-top button throttled with requestAnimationFrame
             const backToTopBtn = document.getElementById('back-to-top');
             let isTicking = false;
 
@@ -1322,7 +1734,7 @@
                 window.scrollTo({ top: 0, behavior: 'smooth' });
             });
 
-            // Bezpieczna implementacja Lightbox (zabezpieczenie przed DOM-XSS)
+            // Safe DOM-based lightbox (no innerHTML injection)
             const dialog = document.getElementById('lightbox-dialog');
             const imgWrapper = document.getElementById('lightbox-img-wrapper');
             const captionElement = document.getElementById('lightbox-caption');
@@ -1335,17 +1747,13 @@
                     if (!sourceImg) return;
 
                     lastFocusedElement = this;
-                    
-                    while (imgWrapper.firstChild) {
-                        imgWrapper.removeChild(imgWrapper.firstChild);
-                    }
-                    while (captionElement.firstChild) {
-                        captionElement.removeChild(captionElement.firstChild);
-                    }
+
+                    while (imgWrapper.firstChild) imgWrapper.removeChild(imgWrapper.firstChild);
+                    while (captionElement.firstChild) captionElement.removeChild(captionElement.firstChild);
 
                     const modalImg = document.createElement('img');
                     modalImg.src = sourceImg.currentSrc || sourceImg.src;
-                    modalImg.alt = sourceImg.getAttribute('alt') || 'Fieldwork inspection artifact';
+                    modalImg.alt = sourceImg.getAttribute('alt') || 'Academic engagement photograph';
                     modalImg.className = 'lightbox-img';
                     imgWrapper.appendChild(modalImg);
 
@@ -1356,7 +1764,7 @@
                             captionElement.appendChild(shortCaption.cloneNode(true));
                         }
                     }
-                    
+
                     document.body.style.overflow = 'hidden';
                     dialog.showModal();
                 });
@@ -1375,18 +1783,18 @@
             });
 
             dialog.addEventListener('close', function() {
-                document.body.style.overflow = ''; 
-                setTimeout(function() { 
+                document.body.style.overflow = '';
+                setTimeout(function() {
                     while (imgWrapper.firstChild) imgWrapper.removeChild(imgWrapper.firstChild);
                     while (captionElement.firstChild) captionElement.removeChild(captionElement.firstChild);
-                }, 200); 
-                
+                }, 200);
+
                 if (lastFocusedElement) {
                     lastFocusedElement.focus();
                 }
             });
 
-            // Obsługa kopiowania adresu e-mail z informacją zwrotną w aria-live
+            // Clipboard email copy with aria-live feedback
             const copyBtn = document.querySelector('.js-action-copy');
             const feedbackDisplay = document.querySelector('.js-contact-feedback');
 
@@ -1395,11 +1803,11 @@
                     const email = this.getAttribute('data-email');
                     try {
                         await navigator.clipboard.writeText(email);
-                        feedbackDisplay.textContent = `[ STATUS: ${email} copied to clipboard ]`;
+                        feedbackDisplay.textContent = `Email copied to clipboard: ${email}`;
                     } catch (err) {
-                        feedbackDisplay.textContent = `[ STATUS: Contact directly at ${email} ]`;
+                        feedbackDisplay.textContent = `Direct email: ${email}`;
                     }
-                    
+
                     setTimeout(function() {
                         feedbackDisplay.textContent = '';
                     }, 4000);
