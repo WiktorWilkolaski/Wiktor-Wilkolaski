@@ -1,0 +1,5 @@
+Contact: mailto:wiktor.wilkolaski@proton.me
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en, pl
+Canonical: https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/.well-known/security.txt
+Policy: https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/#correspondence

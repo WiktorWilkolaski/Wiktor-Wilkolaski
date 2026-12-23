@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /drafts/
+Disallow: /private/
+
+Sitemap: https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/sitemap.xml

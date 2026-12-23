@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, follow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'none';">
+    <title>404 — Document Relocated | Wiktor Wilkołaski</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23121211'/><rect x='0' y='28' width='32' height='4' fill='%238C1D18'/><text x='16' y='21' text-anchor='middle' font-family='Georgia,serif' font-size='14' font-weight='700' fill='%23F4F1EA'>WW</text></svg>">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('ww_theme');
+                var d = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (t === 'ink' || (!t && d)) document.documentElement.classList.add('theme-ink');
+            } catch (e) {}
+        })();
+    </script>
+    <style>
+        :root {
+            --paper: #F4F1EA;
+            --paper-alt: #EAE5DA;
+            --ink: #121211;
+            --ink-muted: #524F49;
+            --rule: #C5BEB0;
+            --rubric: #8C1D18;
+            --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+            --font-sans: "Helvetica Neue", Helvetica, Arial, -apple-system, sans-serif;
+            --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+        }
+        html.theme-ink {
+            --paper: #0E0E0D;
+            --paper-alt: #161614;
+            --ink: #EFECE4;
+            --ink-muted: #9A958A;
+            --rule: #2F2D29;
+            --rubric: #D86256;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 32px 24px;
+            line-height: 1.65;
+        }
+        main {
+            max-width: 660px;
+            width: 100%;
+            border-top: 2px solid var(--ink);
+            border-bottom: 2px solid var(--ink);
+            padding: 36px 0;
+        }
+        .code {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--rubric);
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        h1 {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            line-height: 1.15;
+            margin-bottom: 14px;
+        }
+        p {
+            color: var(--ink-muted);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .links {
+            border-top: 1px solid var(--rule);
+            padding-top: 18px;
+            display: grid;
+            gap: 10px;
+        }
+        .links a {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 9px 0;
+            border-bottom: 1px solid var(--rule);
+            color: var(--ink);
+            text-decoration: none;
+            font-size: 14.5px;
+        }
+        .links a span {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--rubric);
+        }
+        .links a:hover {
+            color: var(--rubric);
+        }
+        .foot {
+            margin-top: 20px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--ink-muted);
+        }
+        .foot a { color: var(--ink); }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="code">HTTP 404 · ARCHIVAL REDIRECT</div>
+        <h1>Requested document has been superseded or relocated.</h1>
+        <p>
+            Older curriculum vitae drafts and portfolio paths have been retired as part of a repository consolidation. Use the canonical links below to access current verified academic files.
+        </p>
+        <nav class="links" aria-label="Canonical documents">
+            <a href="./">Return to Academic Homepage <span>Index →</span></a>
+            <a href="CV_Academic_West_2027.pdf">Full Academic Curriculum Vitae (3 pages, PDF) <span>Download ↓</span></a>
+            <a href="CV_Policy_Advisory_2Page_2027.pdf">Policy &amp; Advisory Brief CV (2 pages, PDF) <span>Download ↓</span></a>
+            <a href="publications.bib">Master Public Bibliography (BibTeX) <span>.BIB ↓</span></a>
+            <a href="wiktor-wilkolaski.vcf">Academic Contact Card (vCard) <span>.VCF ↓</span></a>
+        </nav>
+        <div class="foot">
+            Wiktor Wilkołaski · Warsaw · <a href="mailto:wiktor.wilkolaski@proton.me">wiktor.wilkolaski@proton.me</a>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,22 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
-  <!-- Główna strona portfolio -->
   <url>
     <loc>https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-
-  <!-- Plik CV w formacie PDF -->
   <url>
-    <loc>https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/wiktor-wilkolaski-cv.pdf</loc>
+    <loc>https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/CV_Academic_West_2027.pdf</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/CV_Policy_Advisory_2Page_2027.pdf</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
-  <!-- Pełne portfolio akademickie w formacie PDF -->
   <url>
-    <loc>https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/wiktor-wilkolaski-portfolio-2025_2026.pdf</loc>
-    <priority>0.7</priority>
+    <loc>https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/publications.bib</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
-
+  <url>
+    <loc>https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/llms.txt</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

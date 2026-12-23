@@ -1,0 +1,41 @@
+# Wiktor Wilkołaski
+
+> Legal researcher and legislative drafter based in Warsaw, Poland, working on comparative EU–US–PRC technology law, post-quantum cryptographic governance, cybersecurity supply-chain regulation (NIS 2), and distributed AI liability (Directive (EU) 2024/2853 and Federated Learning).
+
+## Canonical Identity & Contact
+- Name: Wiktor Wilkołaski (ASCII: Wiktor Wilkolaski)
+- Location: Warsaw, Poland
+- Email: wiktor.wilkolaski@proton.me
+- ORCID: https://orcid.org/0009-0003-7810-9073
+- LinkedIn: https://www.linkedin.com/in/wiktor-wilko%C5%82aski-183476325
+- Website: https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/
+
+## Education (Bologna Second Cycle Equivalence)
+- Institution: War Studies University (Akademia Sztuki Wojennej), Faculty of Law and Administration, Warsaw, Poland
+- Programme: Five-year uniform Long-Cycle Master's Degree in Law (Magister Prawa, 2023–2027 Expected)
+- Equivalence: 300 ECTS / EQF Level 7 (integrating undergraduate and postgraduate legal training; equivalent to LL.B. + LL.M. and conferring direct eligibility for doctoral / Ph.D. admission)
+- Pathway & Standing: Individually accelerated pathway (Years 3 and 4 completed; Year 5 in progress); Cumulative GPA: 4.9+/5.0
+- Master's Thesis (in progress): *The Foundations and Evolution of European Union Technology Law – Legal Aspects*
+
+## Downloadable Dossier
+- [Full Academic CV (3 pages, PDF)](https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/CV_Academic_West_2027.pdf): Comprehensive doctoral and grant curriculum vitae (double-blind safe).
+- [Policy & Advisory CV (2 pages, PDF)](https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/CV_Policy_Advisory_2Page_2027.pdf): Concise two-page policy, EU legislative drafting, and advisory profile.
+- [Master Bibliography (BibTeX)](https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/publications.bib): Verified citations for published, in-press, and SSRN works.
+- [Academic Contact Card (vCard)](https://wiktorwilkolaski.github.io/Wiktor-Wilkolaski/wiktor-wilkolaski.vcf): Canonical contact card.
+
+## Publicly Citable Scholarship
+- Badźmirowska-Masłowska, K., & Wilkołaski, W. (Second Author; Sole Presenting Author) (2026). *Quantum Cybercrime: Challenges in the Age of Advancing Quantum Computing Across the European Union, United States of America, and People's Republic of China*. In SciSec 2025 Proceedings, Springer Nature LNCS Vol. 16211, pp. 306–324 (19/66 papers accepted). DOI: https://doi.org/10.1007/978-981-95-4677-0_19
+- Wilkołaski, W. (In Press, 2026). *Redefining Seaworthiness: How Cyber Threats and Space Assets are Rewriting Maritime Law*. In E. Wittbrodt, M. Konopacka, & P. Chyc (Eds.), *Per Mare ad Astra: Space Technology, Governance and Law*, Vol. IV, Polish Academy of Sciences (Gdańsk Branch).
+- Wilkołaski, W. (Presenting Author), & Badźmirowska-Masłowska, K. (2026). *Regulatory Divergence in Quantum Cyberspace: A Comparative Analysis of Regulatory Approaches to Quantum Technologies* (TPRC54, Washington, D.C.). SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7475922
+- Wilkołaski, W. (2026). *The "Quantum Paradox" and "Liability Based on Deterministic Risk": Examining Data Breach Liability, Duty of Care, and Retroactivity in the European Union, United States of America, and People's Republic of China* (9th Biennial TILTing Perspectives Conference, Tilburg University; working paper under revision). SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6875399
+
+*Double-blind peer-review notice:* Active manuscripts currently undergoing double-blind journal review (covering EU ICT supply-chain competence under NIS 2, international civil aviation cyber treaties, and post-quantum encrypted communications under the 1961 Vienna Convention on Diplomatic Relations) are listed descriptively only and omitted by verbatim title until editorial decision.
+
+## Legislative, Editorial & Institutional Record
+- Legislative Intern, Department of Digital Affairs, Government Legislation Centre (Rządowe Centrum Legislacji – RCL), Jul–Aug 2025: NIS 2 transposition (Bill UC32, Art. 67b supply-chain risk governance, Art. 73 KSC turnover-indexed sanctions, Art. 127 § 3 & Art. 28 KPA due-process safeguards; official evaluation: "Excellent").
+- Co-Founder & Vice President of the Management Board, Fundacja na Rzecz Praw Użytkowników Internetu "SAVE THE CLICK" (KRS 0001142420; co-founded Sep 2024, KRS registered 4 Dec 2024).
+- Invited Peer Reviewer, *Journal of Cybersecurity* (Oxford University Press), Jul 2026–Present (anonymous scholarly peer review).
+- ACM Certified Reviewer (Sep 2026–Present; completed official ACM Peer Reviewer Training and Certification programme, reviewers.acm.org).
+- Statutory Honours: Minister of National Defence Scholarship for Significant Scientific Achievements (2025/2026; Art. 458(2)(1) Polish Law on Higher Education and Science, Regulation of 9 Jul 2019, Dz. U. 2019 poz. 1382; capped at 12 recipients/year for peer-reviewed scientific achievements); Commemorative Medal of Gen. Tadeusz Kutrzeba (Rector's Distinction, Jun 2026); Rector's Scholarship & Dean's Honours List (2024/2025–2026/2027).
+- Continuing Training: UNESCO & University of Oxford (2026) — Online Course & Digital Certificate of Completion: *AI, Justice, and the Rule of Law* (EU-supported open global MOOC).
+- Languages: Polish (Native), English (C1, Cambridge C1 Advanced / CAE), French (Intermediate legal reading proficiency; basic spoken proficiency), German (Elementary working knowledge).
